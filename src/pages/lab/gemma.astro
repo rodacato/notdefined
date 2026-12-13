@@ -14,21 +14,24 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 
     <aside class="lab-note">
       <span class="lab-note-tag">Nota de caducidad</span>
-      Medido a mediados de 2026. La IA va a pasos acelerados — peso, velocidad y soporte
-      cambian rápido. Si lees esto mucho después, los números ya no aplican.
+      Medido a mediados de 2026. La IA va a pasos acelerados — peso, velocidad y
+      soporte cambian rápido. Si lees esto mucho después, los números ya no
+      aplican.
     </aside>
 
     <p class="lab-intro">
-      Un experimento: correr un modelo de ~2B de parámetros (≈3 GB de descarga) <strong
-        >100% en tu navegador</strong
-      >, con WebGPU, sin servidor. Nada se descarga hasta que tú lo pidas.
+      Un experimento: correr un modelo de ~2B de parámetros (≈3 GB de descarga){' '}
+      <strong>100% en tu navegador</strong>, con WebGPU, sin servidor. Nada se
+      descarga hasta que tú lo pidas.
     </p>
 
     <div id="env" class="lab-env">
-      <span class="env-item" data-env="webgpu">WebGPU: <b>—</b></span>
-      <span class="env-item" data-env="coi"
-        >Cross-origin isolated: <b>—</b></span
-      >
+      <span class="env-item" data-env="webgpu">
+        WebGPU: <b>—</b>
+      </span>
+      <span class="env-item" data-env="coi">
+        Cross-origin isolated: <b>—</b>
+      </span>
     </div>
 
     <div id="gate" class="lab-gate hidden"></div>
@@ -36,9 +39,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     <section id="panel" class="lab-panel hidden">
       <div class="lab-actions">
         <button id="load" class="lab-btn lab-btn-primary" type="button">
-          Cargar Gemma <span class="lab-size"
-            >(descarga ~3 GB la primera vez)</span
-          >
+          Cargar Gemma{' '}
+          <span class="lab-size">(descarga ~3 GB la primera vez)</span>
         </button>
         <button id="free" class="lab-btn lab-btn-manage" type="button" disabled>
           Liberar memoria
@@ -52,7 +54,9 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       </p>
 
       <div id="progress" class="lab-progress hidden">
-        <div class="lab-bar"><div id="bar" class="lab-bar-fill"></div></div>
+        <div class="lab-bar">
+          <div id="bar" class="lab-bar-fill"></div>
+        </div>
         <p id="progress-text" class="lab-progress-text"></p>
       </div>
 
@@ -67,9 +71,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
               aria-hidden="true"
             >
               <circle cx="12" cy="12" r="3"></circle>
-              <path
-                d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"
-              ></path>
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
             </svg>
             Instrucciones del sistema
           </summary>
@@ -93,7 +95,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
             id="prompt"
             class="lab-prompt"
             rows="1"
-            placeholder="Escribe un mensaje… (Enter para enviar)"></textarea>
+            placeholder="Escribe un mensaje… (Enter para enviar)"
+          ></textarea>
           <button id="generate" class="lab-btn lab-btn-primary" type="submit">
             Enviar
           </button>

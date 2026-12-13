@@ -43,19 +43,24 @@ function formatDate(date: Date) {
     <p class="hero-desc">
       Escribo sobre lo que realmente construyo — arquitectura, decisiones de
       código, experimentos con LLMs, y las cosas que aprendo en el camino.
-      <a href="/about/" class="hero-link">¿Quién está detrás?</a>
+      <a href="/about/" class="hero-link">
+        ¿Quién está detrás?
+      </a>
     </p>
     <div class="hero-meta">
       <span class="hero-meta-item">Adrian Castillo</span>
       <span class="hero-sep">·</span>
       <span class="hero-meta-item">Backend · tech lead · 17+ años</span>
       <span class="hero-sep">·</span>
-      <a href="/projects/" class="hero-meta-link">Proyectos →</a>
+      <a href="/projects/" class="hero-meta-link">
+        Proyectos →
+      </a>
     </div>
     <p class="hero-note">
-      Don't read Spanish? <a href="/cv/" class="hero-link"
-        >My CV speaks English →</a
-      >
+      Don't read Spanish?{' '}
+      <a href="/cv/" class="hero-link">
+        My CV speaks English →
+      </a>
     </p>
   </section>
 
@@ -63,32 +68,30 @@ function formatDate(date: Date) {
   <section data-parallax="0.02">
     <div class="section-header">
       <h2 class="section-label">Posts</h2>
-      <a href="/blog/" class="section-link">Todos los posts →</a>
+      <a href="/blog/" class="section-link">
+        Todos los posts →
+      </a>
     </div>
 
     <ul class="post-list">
       <li class="list-subhead">Empieza por aquí</li>
-      {
-        featuredPosts.map((post) => (
-          <li class="post-list-item featured-item fade-in-item bordered">
-            <a href={`/blog/${post.id}/`} class="post-link featured-link">
-              <span class="post-title">{post.data.title}</span>
-              <span class="featured-desc">{post.data.description}</span>
-            </a>
-          </li>
-        ))
-      }
+      {featuredPosts.map((post) => (
+        <li class="post-list-item featured-item fade-in-item bordered">
+          <a href={`/blog/${post.id}/`} class="post-link featured-link">
+            <span class="post-title">{post.data.title}</span>
+            <span class="featured-desc">{post.data.description}</span>
+          </a>
+        </li>
+      ))}
       <li class="list-subhead bordered">Recientes</li>
-      {
-        recentPosts.map((post) => (
-          <li class="post-list-item fade-in-item bordered">
-            <a href={`/blog/${post.id}/`} class="post-link">
-              <span class="post-title">{post.data.title}</span>
-              <span class="post-date">{formatDate(post.data.pubDate)}</span>
-            </a>
-          </li>
-        ))
-      }
+      {recentPosts.map((post) => (
+        <li class="post-list-item fade-in-item bordered">
+          <a href={`/blog/${post.id}/`} class="post-link">
+            <span class="post-title">{post.data.title}</span>
+            <span class="post-date">{formatDate(post.data.pubDate)}</span>
+          </a>
+        </li>
+      ))}
     </ul>
   </section>
 
@@ -96,20 +99,20 @@ function formatDate(date: Date) {
   <section class="til-section" data-parallax="0.035">
     <div class="section-header">
       <h2 class="section-label">TIL recientes</h2>
-      <a href="/til/" class="section-link">Ver todos →</a>
+      <a href="/til/" class="section-link">
+        Ver todos →
+      </a>
     </div>
 
     <ul class="post-list">
-      {
-        tils.map((entry, i) => (
-          <li class={`post-list-item fade-in-item${i > 0 ? ' bordered' : ''}`}>
-            <a href={`/til/${entry.id}/`} class="post-link">
-              <span class="post-title">{entry.data.title}</span>
-              <span class="post-date">{formatDate(entry.data.date)}</span>
-            </a>
-          </li>
-        ))
-      }
+      {tils.map((entry, i) => (
+        <li class={`post-list-item fade-in-item${i > 0 ? ' bordered' : ''}`}>
+          <a href={`/til/${entry.id}/`} class="post-link">
+            <span class="post-title">{entry.data.title}</span>
+            <span class="post-date">{formatDate(entry.data.date)}</span>
+          </a>
+        </li>
+      ))}
     </ul>
   </section>
 
@@ -117,20 +120,20 @@ function formatDate(date: Date) {
   <section class="labs-section" data-parallax="0.05">
     <div class="section-header">
       <h2 class="section-label">Labs</h2>
-      <a href="/lab/" class="section-link">Ver todos →</a>
+      <a href="/lab/" class="section-link">
+        Ver todos →
+      </a>
     </div>
 
     <ul class="post-list">
-      {
-        recentLabs.map((lab, i) => (
-          <li class={`post-list-item fade-in-item${i > 0 ? ' bordered' : ''}`}>
-            <a href={labHref(lab)} class="post-link" {...labLinkAttrs(lab)}>
-              <span class="post-title">{lab.title}</span>
-              <span class="post-date">{statusLabel[lab.status]}</span>
-            </a>
-          </li>
-        ))
-      }
+      {recentLabs.map((lab, i) => (
+        <li class={`post-list-item fade-in-item${i > 0 ? ' bordered' : ''}`}>
+          <a href={labHref(lab)} class="post-link" {...labLinkAttrs(lab)}>
+            <span class="post-title">{lab.title}</span>
+            <span class="post-date">{statusLabel[lab.status]}</span>
+          </a>
+        </li>
+      ))}
     </ul>
   </section>
 </BaseLayout>

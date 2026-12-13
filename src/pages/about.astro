@@ -30,52 +30,48 @@ const icons: Record<string, string> = {
     <p class="about-bio">{siteProfile.bio}</p>
 
     <div class="socials">
-      {
-        siteProfile.socials.map((social) => (
-          <a
-            href={social.href}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="social-pill"
-            title={social.label}
-          >
-            <span class="social-icon" set:html={icons[social.label]} />
-            <span>{social.label}</span>
-          </a>
-        ))
-      }
+      {siteProfile.socials.map((social) => (
+        <a
+          href={social.href}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-pill"
+          title={social.label}
+        >
+          <span class="social-icon" set:html={icons[social.label]} />
+          <span>{social.label}</span>
+        </a>
+      ))}
     </div>
 
     <h2 class="section-title">En qué soy fuerte</h2>
     <ul class="expertise">
-      {siteProfile.expertise.map((item) => <li>{item}</li>)}
+      {siteProfile.expertise.map((item) => (
+        <li>{item}</li>
+      ))}
     </ul>
 
     <h2 class="section-title">Stack</h2>
     <dl class="stack">
-      {
-        cv.skills.map((group) => (
-          <div class="stack-group">
-            <dt class="stack-label">{group.group}</dt>
-            <dd class="stack-items">{group.items.join(' · ')}</dd>
-          </div>
-        ))
-      }
+      {cv.skills.map((group) => (
+        <div class="stack-group">
+          <dt class="stack-label">{group.group}</dt>
+          <dd class="stack-items">{group.items.join(' · ')}</dd>
+        </div>
+      ))}
     </dl>
 
     <h2 class="section-title">Trayectoria</h2>
     <ul class="timeline">
-      {
-        recentRoles.map((job) => (
-          <li class="timeline-item">
-            <div class="timeline-head">
-              <span class="timeline-company">{job.company}</span>
-              <span class="timeline-period">{job.period}</span>
-            </div>
-            <span class="timeline-role">{job.role}</span>
-          </li>
-        ))
-      }
+      {recentRoles.map((job) => (
+        <li class="timeline-item">
+          <div class="timeline-head">
+            <span class="timeline-company">{job.company}</span>
+            <span class="timeline-period">{job.period}</span>
+          </div>
+          <span class="timeline-role">{job.role}</span>
+        </li>
+      ))}
     </ul>
     <h2 class="section-title">Fuera del código</h2>
     <p class="about-bio">
@@ -89,7 +85,9 @@ const icons: Record<string, string> = {
 
     <div class="cv-cta-row">
       <p class="cv-cta-lead">¿Quieres la versión completa?</p>
-      <a href="/cv/" class="cv-cta">Ver CV completo y descargable →</a>
+      <a href="/cv/" class="cv-cta">
+        Ver CV completo y descargable →
+      </a>
     </div>
   </section>
 </BaseLayout>

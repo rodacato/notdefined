@@ -65,20 +65,19 @@ const topTags = Object.entries(tagCounts)
     role="status"
     aria-live="polite"
     aria-atomic="true"
-  >
-  </p>
+  ></p>
   <ul id="results" class="card-list"></ul>
 
   <div id="suggestions" class="suggestions">
-    <p id="suggestions-title" class="suggestions-title">Explora por tema</p>
+    <p id="suggestions-title" class="suggestions-title">
+      Explora por tema
+    </p>
     <div class="suggestions-tags">
-      {
-        topTags.map((tag) => (
-          <button type="button" class="suggest-tag" data-tag={tag}>
-            {tag}
-          </button>
-        ))
-      }
+      {topTags.map((tag) => (
+        <button type="button" class="suggest-tag" data-tag={tag}>
+          {tag}
+        </button>
+      ))}
     </div>
   </div>
 </BaseLayout>

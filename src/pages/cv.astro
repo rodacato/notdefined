@@ -19,9 +19,9 @@ const featuredTestimonials = testimonials.filter((t) => t.featured);
         <p class="cv-lane">{cv.lane}</p>
       </div>
       <div class="cv-actions">
-        <button class="cv-download" type="button" data-print
-          >Descargar PDF</button
-        >
+        <button class="cv-download" type="button" data-print>
+          Descargar PDF
+        </button>
         <button class="cv-download" type="button" data-print-short>
           Versión corta
         </button>
@@ -30,16 +30,14 @@ const featuredTestimonials = testimonials.filter((t) => t.featured);
 
     <p class="cv-contact">
       {cv.location} · <a href={`mailto:${cv.email}`}>{cv.email}</a>
-      {
-        cv.links.map((link) => (
-          <>
-            {' · '}
-            <a href={link.href} target="_blank" rel="noopener noreferrer">
-              {link.label}
-            </a>
-          </>
-        ))
-      }
+      {cv.links.map((link) => (
+        <>
+          {' · '}
+          <a href={link.href} target="_blank" rel="noopener noreferrer">
+            {link.label}
+          </a>
+        </>
+      ))}
     </p>
 
     <p class="cv-summary">{cv.summary}</p>
@@ -47,61 +45,55 @@ const featuredTestimonials = testimonials.filter((t) => t.featured);
     <section class="cv-section">
       <h2 class="cv-section-title">Skills</h2>
       <dl class="cv-skills">
-        {
-          cv.skills.map((group) => (
-            <div class="cv-skill-group">
-              <dt class="cv-skill-label">
-                {group.group}
-                {'\u00A0'}
-              </dt>
-              <dd class="cv-skill-items">{group.items.join(' · ')}</dd>
-            </div>
-          ))
-        }
+        {cv.skills.map((group) => (
+          <div class="cv-skill-group">
+            <dt class="cv-skill-label">
+              {group.group}
+              {'\u00A0'}
+            </dt>
+            <dd class="cv-skill-items">{group.items.join(' · ')}</dd>
+          </div>
+        ))}
       </dl>
     </section>
 
     <section class="cv-section">
       <h2 class="cv-section-title">Experience</h2>
-      {
-        cv.experience.map((job) => (
-          <div class="cv-job" data-earlier={job.earlier ? '' : undefined}>
-            <div class="cv-job-head">
-              <span class="cv-job-company">
-                {job.company}
-                {'\u00A0'}
-              </span>
-              <span class="cv-job-period">{job.period}</span>
-            </div>
-            <div class="cv-job-sub">
-              <span class="cv-job-role">
-                {job.role}
-                {'\u00A0'}
-              </span>
-              <span class="cv-job-loc">{job.location}</span>
-            </div>
-            <ul class="cv-job-highlights">
-              {job.highlights.map((h) => (
-                <li>{h}</li>
-              ))}
-            </ul>
-            <p class="cv-job-stack">{job.stack.join(' · ')}</p>
+      {cv.experience.map((job) => (
+        <div class="cv-job" data-earlier={job.earlier ? '' : undefined}>
+          <div class="cv-job-head">
+            <span class="cv-job-company">
+              {job.company}
+              {'\u00A0'}
+            </span>
+            <span class="cv-job-period">{job.period}</span>
           </div>
-        ))
-      }
+          <div class="cv-job-sub">
+            <span class="cv-job-role">
+              {job.role}
+              {'\u00A0'}
+            </span>
+            <span class="cv-job-loc">{job.location}</span>
+          </div>
+          <ul class="cv-job-highlights">
+            {job.highlights.map((h) => (
+              <li>{h}</li>
+            ))}
+          </ul>
+          <p class="cv-job-stack">{job.stack.join(' · ')}</p>
+        </div>
+      ))}
       <div class="cv-earlier">
         <h3 class="cv-earlier-title">Earlier roles</h3>
         <ul class="cv-earlier-list">
-          {
-            cv.experience
-              .filter((job) => job.earlier)
-              .map((job) => (
-                <li>
-                  <strong>{job.company}</strong> — {job.role} · {job.location} ·{' '}
-                  {job.period}
-                </li>
-              ))
-          }
+          {cv.experience
+            .filter((job) => job.earlier)
+            .map((job) => (
+              <li>
+                <strong>{job.company}</strong> — {job.role} · {job.location} ·{' '}
+                {job.period}
+              </li>
+            ))}
         </ul>
       </div>
     </section>
@@ -109,55 +101,53 @@ const featuredTestimonials = testimonials.filter((t) => t.featured);
     <div class="cv-grid">
       <section class="cv-section">
         <h2 class="cv-section-title">Education</h2>
-        {
-          cv.education.map((ed) => (
-            <p class="cv-line">
-              <strong>{ed.degree}</strong>
-              <br />
-              {ed.school} · {ed.period}
-            </p>
-          ))
-        }
+        {cv.education.map((ed) => (
+          <p class="cv-line">
+            <strong>{ed.degree}</strong>
+            <br />
+            {ed.school} · {ed.period}
+          </p>
+        ))}
       </section>
 
       <section class="cv-section">
         <h2 class="cv-section-title">Awards</h2>
-        {cv.awards.map((a) => <p class="cv-line">{a}</p>)}
+        {cv.awards.map((a) => (
+          <p class="cv-line">{a}</p>
+        ))}
       </section>
 
       <section class="cv-section">
         <h2 class="cv-section-title">Languages</h2>
-        {
-          cv.languages.map((l) => (
-            <p class="cv-line">
-              {l.name} — {l.level}
-            </p>
-          ))
-        }
+        {cv.languages.map((l) => (
+          <p class="cv-line">
+            {l.name} — {l.level}
+          </p>
+        ))}
       </section>
 
       <section class="cv-section cv-beyond">
         <h2 class="cv-section-title">Beyond code</h2>
-        {cv.interests.map((i) => <p class="cv-line">{i}</p>)}
+        {cv.interests.map((i) => (
+          <p class="cv-line">{i}</p>
+        ))}
       </section>
     </div>
 
     <section class="cv-section cv-recs-section">
       <h2 class="cv-section-title">Recommendations</h2>
       <div class="cv-recs">
-        {
-          featuredTestimonials.map((t) => (
-            <figure class="cv-rec">
-              <blockquote class="cv-rec-quote">{t.quote}</blockquote>
-              <figcaption class="cv-rec-by">
-                <span class="cv-rec-name">{t.name}</span>
-                <span class="cv-rec-role">
-                  {t.role} — {t.relationship}
-                </span>
-              </figcaption>
-            </figure>
-          ))
-        }
+        {featuredTestimonials.map((t) => (
+          <figure class="cv-rec">
+            <blockquote class="cv-rec-quote">{t.quote}</blockquote>
+            <figcaption class="cv-rec-by">
+              <span class="cv-rec-name">{t.name}</span>
+              <span class="cv-rec-role">
+                {t.role} — {t.relationship}
+              </span>
+            </figcaption>
+          </figure>
+        ))}
       </div>
     </section>
   </article>

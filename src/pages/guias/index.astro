@@ -33,11 +33,12 @@ function spineTitle(title: string, collection: string) {
   <section class="realm" aria-label="Guías">
     <header class="realm-head">
       <p class="realm-tag">
-        REFERENCIA <span class="sep">//</span> NIVEL DESBLOQUEADO<span
-          class="cur">_</span
-        >
+        REFERENCIA <span class="sep">//</span> NIVEL DESBLOQUEADO
+        <span class="cur">_</span>
       </p>
-      <h1 class="realm-title realm-glitch" data-text="Guías">Guías</h1>
+      <h1 class="realm-title realm-glitch" data-text="Guías">
+        Guías
+      </h1>
       <p class="realm-lede">
         La colección. Referencias interactivas que se consultan, no que se leen
         de corrido — cada guía es su propia página, con su paleta y su
@@ -45,74 +46,72 @@ function spineTitle(title: string, collection: string) {
       </p>
     </header>
 
-    {
-      shelves.map((shelf, i) => (
-        <details class="shelf-section" open data-col={shelf.col.id}>
-          <summary class="shelf-summary">
-            <span class="shelf-name">
-              COLECCIÓN {String(i + 1).padStart(2, '0')}{' '}
-              <span class="sep">//</span> {shelf.col.name.toUpperCase()}
-            </span>
-            <span class="shelf-count">
-              {shelf.items.length}{' '}
-              {shelf.items.length === 1
-                ? shelf.col.itemLabel.replace(/s$/, '')
-                : shelf.col.itemLabel}
-            </span>
-            <svg class="shelf-chevron" viewBox="0 0 12 12" aria-hidden="true">
-              <path
-                d="M4.5 2.5 L8 6 L4.5 9.5"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.6"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              />
-            </svg>
-            {/* Dentro del summary a propósito: colapsada, la colección sigue
+    {shelves.map((shelf, i) => (
+      <details class="shelf-section" open data-col={shelf.col.id}>
+        <summary class="shelf-summary">
+          <span class="shelf-name">
+            COLECCIÓN {String(i + 1).padStart(2, '0')}{' '}
+            <span class="sep">//</span> {shelf.col.name.toUpperCase()}
+          </span>
+          <span class="shelf-count">
+            {shelf.items.length}{' '}
+            {shelf.items.length === 1
+              ? shelf.col.itemLabel.replace(/s$/, '')
+              : shelf.col.itemLabel}
+          </span>
+          <svg class="shelf-chevron" viewBox="0 0 12 12" aria-hidden="true">
+            <path
+              d="M4.5 2.5 L8 6 L4.5 9.5"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+          {/* Dentro del summary a propósito: colapsada, la colección sigue
                 diciendo qué guarda. */}
-            <span class="shelf-hook">{shelf.col.hook}</span>
-          </summary>
-          <ol class="shelf">
-            {shelf.items.map((guia) => (
-              <li
-                class:list={['spine', `texture-${guia.theme.texture}`]}
-                style={`--g-canvas:${guia.theme.canvas};--g-ink:${guia.theme.ink};--g-soft:${guia.theme.inkSoft};--g-accent:${guia.theme.accent};--g-border:${guia.theme.border};--g-display:'${guia.theme.displayFamily}';`}
-              >
-                <a href={`/guias/${guia.slug}/`} class="spine-link">
-                  {guia.tomo && (
-                    <div class="spine-rail">
-                      <span class="spine-tomo">{ROMAN[guia.tomo]}</span>
-                      <span class="spine-tomo-label">Tomo</span>
-                    </div>
-                  )}
-                  {guia.nivel && (
-                    <div class="spine-rail">
-                      <span class="spine-tomo spine-nivel">{guia.nivel}</span>
-                      <span class="spine-tomo-label">Nivel</span>
-                    </div>
-                  )}
-                  <div class="spine-body">
-                    <h2 class="spine-title">
-                      {spineTitle(guia.title, guia.collection)}
-                    </h2>
-                    <p class="spine-blurb">{guia.blurb}</p>
-                    <div class="spine-foot">
-                      <div class="spine-tags">
-                        {guia.tags.map((t) => (
-                          <TagPill label={t} />
-                        ))}
-                      </div>
-                      <span class="spine-cta">Ábrela →</span>
-                    </div>
+          <span class="shelf-hook">{shelf.col.hook}</span>
+        </summary>
+        <ol class="shelf">
+          {shelf.items.map((guia) => (
+            <li
+              class:list={['spine', `texture-${guia.theme.texture}`]}
+              style={`--g-canvas:${guia.theme.canvas};--g-ink:${guia.theme.ink};--g-soft:${guia.theme.inkSoft};--g-accent:${guia.theme.accent};--g-border:${guia.theme.border};--g-display:'${guia.theme.displayFamily}';`}
+            >
+              <a href={`/guias/${guia.slug}/`} class="spine-link">
+                {guia.tomo && (
+                  <div class="spine-rail">
+                    <span class="spine-tomo">{ROMAN[guia.tomo]}</span>
+                    <span class="spine-tomo-label">Tomo</span>
                   </div>
-                </a>
-              </li>
-            ))}
-          </ol>
-        </details>
-      ))
-    }
+                )}
+                {guia.nivel && (
+                  <div class="spine-rail">
+                    <span class="spine-tomo spine-nivel">{guia.nivel}</span>
+                    <span class="spine-tomo-label">Nivel</span>
+                  </div>
+                )}
+                <div class="spine-body">
+                  <h2 class="spine-title">
+                    {spineTitle(guia.title, guia.collection)}
+                  </h2>
+                  <p class="spine-blurb">{guia.blurb}</p>
+                  <div class="spine-foot">
+                    <div class="spine-tags">
+                      {guia.tags.map((t) => (
+                        <TagPill label={t} />
+                      ))}
+                    </div>
+                    <span class="spine-cta">Ábrela →</span>
+                  </div>
+                </div>
+              </a>
+            </li>
+          ))}
+        </ol>
+      </details>
+    ))}
 
     <!-- Recuerda qué colecciones dejaste colapsadas. Va inline y DESPUÉS de
          los <details> a propósito: corre antes del primer paint, así no se

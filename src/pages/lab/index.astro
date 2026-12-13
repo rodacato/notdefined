@@ -16,42 +16,40 @@ import { labs, labHref, labLinkAttrs, statusLabel } from '../../data/labs';
   />
 
   <ul class="lab-grid">
-    {
-      labs.map((lab) => (
-        <li class="lab-grid-item fade-in-item">
-          <a href={labHref(lab)} class="lab-link" {...labLinkAttrs(lab)}>
-            {lab.image && (
-              <img class="lab-shot" src={lab.image} alt="" loading="lazy" />
-            )}
-            <span class={`lab-status lab-status-${lab.status}`}>
-              <span class="lab-dot" />
-              {statusLabel[lab.status]}
-            </span>
-            <h2 class="lab-name">{lab.title}</h2>
-            <p class="lab-blurb">{lab.blurb}</p>
-            {lab.tags.length > 0 && (
-              <div class="lab-tags">
-                {lab.tags.map((t) => (
-                  <TagPill label={t} />
-                ))}
-              </div>
-            )}
-            {(lab.requirements || lab.metric) && (
-              <p class="lab-specs">
-                {lab.requirements && <span>{lab.requirements}</span>}
-                {lab.metric && <span class="lab-metric">{lab.metric}</span>}
-              </p>
-            )}
-            <span class="lab-cta">Córrelo {lab.href ? '↗' : '→'}</span>
-          </a>
-          {lab.post && (
-            <a href={lab.post.href} class="lab-post-link">
-              {lab.post.label} →
-            </a>
+    {labs.map((lab) => (
+      <li class="lab-grid-item fade-in-item">
+        <a href={labHref(lab)} class="lab-link" {...labLinkAttrs(lab)}>
+          {lab.image && (
+            <img class="lab-shot" src={lab.image} alt="" loading="lazy" />
           )}
-        </li>
-      ))
-    }
+          <span class={`lab-status lab-status-${lab.status}`}>
+            <span class="lab-dot" />
+            {statusLabel[lab.status]}
+          </span>
+          <h2 class="lab-name">{lab.title}</h2>
+          <p class="lab-blurb">{lab.blurb}</p>
+          {lab.tags.length > 0 && (
+            <div class="lab-tags">
+              {lab.tags.map((t) => (
+                <TagPill label={t} />
+              ))}
+            </div>
+          )}
+          {(lab.requirements || lab.metric) && (
+            <p class="lab-specs">
+              {lab.requirements && <span>{lab.requirements}</span>}
+              {lab.metric && <span class="lab-metric">{lab.metric}</span>}
+            </p>
+          )}
+          <span class="lab-cta">Córrelo {lab.href ? '↗' : '→'}</span>
+        </a>
+        {lab.post && (
+          <a href={lab.post.href} class="lab-post-link">
+            {lab.post.label} →
+          </a>
+        )}
+      </li>
+    ))}
   </ul>
 </BaseLayout>
 

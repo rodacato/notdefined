@@ -51,30 +51,28 @@ function formatDate(date: Date) {
   />
 
   <CardList>
-    {
-      posts.map((post) => (
-        <li class="card-list-item">
-          <a href={`/blog/${post.id}/`} class="post-link">
-            <div class="post-meta">
-              <span class="post-title">{post.data.title}</span>
-              <p class="post-desc">{post.data.description}</p>
-              {post.data.tags.length > 0 && (
-                <div class="tag-row">
-                  {post.data.tags.map((itemTag: string) => (
-                    <TagPill
-                      label={itemTag}
-                      href={`/blog/tags/${itemTag}/`}
-                      active={itemTag === tag}
-                    />
-                  ))}
-                </div>
-              )}
-            </div>
-            <span class="post-date">{formatDate(post.data.pubDate)}</span>
-          </a>
-        </li>
-      ))
-    }
+    {posts.map((post) => (
+      <li class="card-list-item">
+        <a href={`/blog/${post.id}/`} class="post-link">
+          <div class="post-meta">
+            <span class="post-title">{post.data.title}</span>
+            <p class="post-desc">{post.data.description}</p>
+            {post.data.tags.length > 0 && (
+              <div class="tag-row">
+                {post.data.tags.map((itemTag: string) => (
+                  <TagPill
+                    label={itemTag}
+                    href={`/blog/tags/${itemTag}/`}
+                    active={itemTag === tag}
+                  />
+                ))}
+              </div>
+            )}
+          </div>
+          <span class="post-date">{formatDate(post.data.pubDate)}</span>
+        </a>
+      </li>
+    ))}
   </CardList>
 </BaseLayout>
 

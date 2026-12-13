@@ -36,30 +36,28 @@ function formatDate(date: Date) {
     description="Cosas que aprendí hoy. Sin estructura y sin pretensiones; lo suficiente para no olvidarlas."
   />
 
-  {
-    months.map((month) => (
-      <section class="month-section">
-        <h2 class="month-heading">{month}</h2>
-        <CardList>
-          {byMonth.get(month)!.map((entry) => (
-            <li class="card-list-item fade-in-item">
-              <a href={`/til/${entry.id}/`} class="til-link">
-                <span class="til-title">{entry.data.title}</span>
-                <div class="til-footer">
-                  <div class="tag-row">
-                    {entry.data.tags.map((tag: string) => (
-                      <TagPill label={tag} />
-                    ))}
-                  </div>
-                  <span class="til-date">{formatDate(entry.data.date)}</span>
+  {months.map((month) => (
+    <section class="month-section">
+      <h2 class="month-heading">{month}</h2>
+      <CardList>
+        {byMonth.get(month)!.map((entry) => (
+          <li class="card-list-item fade-in-item">
+            <a href={`/til/${entry.id}/`} class="til-link">
+              <span class="til-title">{entry.data.title}</span>
+              <div class="til-footer">
+                <div class="tag-row">
+                  {entry.data.tags.map((tag: string) => (
+                    <TagPill label={tag} />
+                  ))}
                 </div>
-              </a>
-            </li>
-          ))}
-        </CardList>
-      </section>
-    ))
-  }
+                <span class="til-date">{formatDate(entry.data.date)}</span>
+              </div>
+            </a>
+          </li>
+        ))}
+      </CardList>
+    </section>
+  ))}
 </BaseLayout>
 
 <style>

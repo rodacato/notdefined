@@ -54,14 +54,14 @@ const ogImageURL = new URL('/logo.png', Astro.site);
     <div class="realm-scanlines" aria-hidden="true"></div>
 
     <header class="realm-header">
-      <div
-        class="mx-auto flex w-full max-w-5xl items-center justify-between px-6 py-4"
-      >
+      <div class="mx-auto flex w-full max-w-5xl items-center justify-between px-6 py-4">
         <a href="/guias/" class="realm-brand" data-text="notdefined">
           notdefined<span class="realm-cursor">_</span>
         </a>
         <nav class="realm-nav">
-          <a href="/" class="realm-exit">← volver a la superficie</a>
+          <a href="/" class="realm-exit">
+            ← volver a la superficie
+          </a>
         </nav>
       </div>
       <div class="realm-header-line" aria-hidden="true"></div>
@@ -72,9 +72,7 @@ const ogImageURL = new URL('/logo.png', Astro.site);
     </main>
 
     <footer class="realm-footer">
-      <div
-        class="mx-auto flex w-full max-w-5xl items-center justify-between gap-4 px-6 py-6"
-      >
+      <div class="mx-auto flex w-full max-w-5xl items-center justify-between gap-4 px-6 py-6">
         <p class="realm-foot-text">
           © {new Date().getFullYear()}
           {siteProfile.name} · nivel secreto
