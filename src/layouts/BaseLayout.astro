@@ -422,28 +422,19 @@ const ogImageURL = new URL('/logo.png', Astro.site);
   if (items.length > 0) {
     const observer = new IntersectionObserver(
       (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-visible');
-            observer.unobserve(entry.target);
-          }
-        });
+        entries
+          .filter((entry) => entry.isIntersecting)
+          .forEach(({ target }, i) => {
+            (target as HTMLElement).style.transitionDelay =
+              `${Math.min(i, 5) * 50}ms`;
+            target.classList.add('is-visible');
+            observer.unobserve(target);
+          });
       },
       { threshold: 0.1 },
     );
-    items.forEach((item, i) => {
-      (item as HTMLElement).style.transitionDelay = `${i * 50}ms`;
-      observer.observe(item);
-    });
+    items.forEach((item) => observer.observe(item));
   }
-
-  // Tag pills staggered landing
-  document.querySelectorAll<HTMLElement>('.tag-pill').forEach((pill) => {
-    const siblings = pill.parentElement?.children ?? [];
-    const i = Array.prototype.indexOf.call(siblings, pill);
-    pill.style.animationDelay = `${Math.min(i, 5) * 60}ms`;
-    pill.classList.add('is-landed');
-  });
 
   // Konami code → nivel secreto (/guias). Puerta dramática, no la única:
   // /guias también está en el pie y es públicamente descubrible.
