@@ -90,9 +90,9 @@ Small pill rendering a single tag. Three states: default, hover, active.
 - Hover: border + text shift to accent.
 - Active: background fills with accent, text inverts to background color.
 
-**Animation:** tags animate in (`tag-land`) when the parent enters `.is-visible` — see "Staggered fade-in" below.
+**Animation:** tags animate in (`tag-land`) as soon as they render, staggered by position within their container. CSS only, so tags added by a script animate too and nothing stays hidden without JavaScript.
 
-**CSS classes:** `.tag-pill`, `.tag-pill.is-active`, `.tag-pill.is-landed`.
+**CSS classes:** `.tag-pill`, `.tag-pill.is-active`.
 
 ---
 
@@ -148,7 +148,7 @@ Rendered as `body::before` at `z-index: 9999` (above all UI), opacity 0.03. SVG 
 
 ## Staggered fade-in
 
-`.fade-in-item` — class for any element that should fade + translate in on scroll. Combined with `.is-visible` (toggled by an IntersectionObserver in `BaseLayout.astro`) to trigger the animation.
+`.fade-in-item` — class for any element that should fade + translate in on scroll. Combined with `.is-visible` (toggled by an IntersectionObserver in `BaseLayout.astro`) to trigger the animation. The stagger counts within the batch that enters the viewport together, and `@media (scripting: none)` shows the items when JavaScript is off.
 
 ```css
 .fade-in-item {

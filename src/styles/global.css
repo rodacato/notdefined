@@ -349,24 +349,36 @@ body::before {
   border: 1px solid var(--color-border);
   white-space: nowrap;
   text-decoration: none;
-  opacity: 0;
-  transform: translateY(6px);
-  animation: tag-land 0.35s ease forwards;
-  animation-play-state: paused;
+  animation: tag-land 0.35s ease backwards;
   transition:
     border-color 150ms ease,
     color 150ms ease;
 }
 
-.is-visible .tag-pill,
-.tag-pill.is-landed {
-  animation-play-state: running;
+.tag-pill:nth-child(2) {
+  animation-delay: 60ms;
+}
+
+.tag-pill:nth-child(3) {
+  animation-delay: 120ms;
+}
+
+.tag-pill:nth-child(4) {
+  animation-delay: 180ms;
+}
+
+.tag-pill:nth-child(5) {
+  animation-delay: 240ms;
+}
+
+.tag-pill:nth-child(n + 6) {
+  animation-delay: 300ms;
 }
 
 @keyframes tag-land {
-  to {
-    opacity: 1;
-    transform: translateY(0);
+  from {
+    opacity: 0;
+    transform: translateY(6px);
   }
 }
 
@@ -419,6 +431,14 @@ body::before {
   transform: translateY(0);
 }
 
+/* Sin JS nadie agrega .is-visible: el contenido se queda visible desde el inicio. */
+@media (scripting: none) {
+  .fade-in-item {
+    opacity: 1;
+    transform: none;
+  }
+}
+
 /* ── Hover accent border on card items ───────────────────── */
 .card-list-item {
   position: relative;
@@ -458,8 +478,10 @@ body::before {
   *::before,
   *::after {
     animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
     scroll-behavior: auto !important;
   }
   .fade-in-item {
