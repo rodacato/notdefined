@@ -76,37 +76,35 @@ function formatDateShort(date: Date) {
 >
   <article>
     <!-- Back link -->
-    <a href="/blog/" class="back-link">← Todos los posts</a>
+    <a href="/blog/" class="back-link">
+      ← Todos los posts
+    </a>
 
     <!-- Draft banner -->
-    {
-      post.data.draft && (
-        <div class="draft-banner">
-          <span class="draft-badge">DRAFT</span>
-          <span class="draft-text">
-            Este post es un borrador y no aparece en el sitio.
-          </span>
-        </div>
-      )
-    }
+    {post.data.draft && (
+      <div class="draft-banner">
+        <span class="draft-badge">DRAFT</span>
+        <span class="draft-text">
+          Este post es un borrador y no aparece en el sitio.
+        </span>
+      </div>
+    )}
 
     <!-- Series banner -->
-    {
-      post.data.series && (
-        <div class="series-banner">
-          <span class="series-label">Serie</span>
-          <a
-            href={`/blog/series/${encodeURIComponent(post.data.series)}/`}
-            class="series-name"
-          >
-            {post.data.series}
-          </a>
-          <span class="series-part">
-            Parte {seriesIndex + 1} de {seriesPosts.length}
-          </span>
-        </div>
-      )
-    }
+    {post.data.series && (
+      <div class="series-banner">
+        <span class="series-label">Serie</span>
+        <a
+          href={`/blog/series/${encodeURIComponent(post.data.series)}/`}
+          class="series-name"
+        >
+          {post.data.series}
+        </a>
+        <span class="series-part">
+          Parte {seriesIndex + 1} de {seriesPosts.length}
+        </span>
+      </div>
+    )}
 
     <!-- Header -->
     <header class="post-header">
@@ -117,20 +115,18 @@ function formatDateShort(date: Date) {
         </time>
         <span class="separator">·</span>
         <span class="read-time">{mins} min de lectura</span>
-        {
-          post.data.tags.length > 0 && (
-            <>
-              <span class="separator">·</span>
-              <div class="tag-row">
-                {post.data.tags.map((tag: string) => (
-                  <a href={`/blog/tags/${tag}/`} class="tag">
-                    {tag}
-                  </a>
-                ))}
-              </div>
-            </>
-          )
-        }
+        {post.data.tags.length > 0 && (
+          <>
+            <span class="separator">·</span>
+            <div class="tag-row">
+              {post.data.tags.map((tag: string) => (
+                <a href={`/blog/tags/${tag}/`} class="tag">
+                  {tag}
+                </a>
+              ))}
+            </div>
+          </>
+        )}
       </div>
     </header>
 
@@ -143,54 +139,50 @@ function formatDateShort(date: Date) {
   </article>
 
   <!-- Series prev/next -->
-  {
-    (prevInSeries || nextInSeries) && (
-      <nav class="series-nav" aria-label="Navegación de la serie">
-        <p class="series-nav-label">Más en esta serie</p>
-        <div class="series-nav-links">
-          {prevInSeries && (
-            <a
-              href={`/blog/${prevInSeries.id}/`}
-              class="series-nav-item series-nav-prev"
-            >
-              <span class="nav-dir">← Anterior</span>
-              <span class="nav-title">{prevInSeries.data.title}</span>
-            </a>
-          )}
-          {nextInSeries && (
-            <a
-              href={`/blog/${nextInSeries.id}/`}
-              class="series-nav-item series-nav-next"
-            >
-              <span class="nav-dir">Siguiente →</span>
-              <span class="nav-title">{nextInSeries.data.title}</span>
-            </a>
-          )}
-        </div>
-      </nav>
-    )
-  }
+  {(prevInSeries || nextInSeries) && (
+    <nav class="series-nav" aria-label="Navegación de la serie">
+      <p class="series-nav-label">Más en esta serie</p>
+      <div class="series-nav-links">
+        {prevInSeries && (
+          <a
+            href={`/blog/${prevInSeries.id}/`}
+            class="series-nav-item series-nav-prev"
+          >
+            <span class="nav-dir">← Anterior</span>
+            <span class="nav-title">{prevInSeries.data.title}</span>
+          </a>
+        )}
+        {nextInSeries && (
+          <a
+            href={`/blog/${nextInSeries.id}/`}
+            class="series-nav-item series-nav-next"
+          >
+            <span class="nav-dir">Siguiente →</span>
+            <span class="nav-title">{nextInSeries.data.title}</span>
+          </a>
+        )}
+      </div>
+    </nav>
+  )}
 
   <!-- Related posts -->
-  {
-    related.length > 0 && (
-      <aside class="related">
-        <h2 class="related-title">Posts relacionados</h2>
-        <ul class="related-list">
-          {related.map((rel) => (
-            <li class="related-item">
-              <a href={`/blog/${rel.id}/`} class="related-link">
-                <span class="related-post-title">{rel.data.title}</span>
-                <span class="related-date">
-                  {formatDateShort(rel.data.pubDate)}
-                </span>
-              </a>
-            </li>
-          ))}
-        </ul>
-      </aside>
-    )
-  }
+  {related.length > 0 && (
+    <aside class="related">
+      <h2 class="related-title">Posts relacionados</h2>
+      <ul class="related-list">
+        {related.map((rel) => (
+          <li class="related-item">
+            <a href={`/blog/${rel.id}/`} class="related-link">
+              <span class="related-post-title">{rel.data.title}</span>
+              <span class="related-date">
+                {formatDateShort(rel.data.pubDate)}
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </aside>
+  )}
 </BaseLayout>
 
 <style>

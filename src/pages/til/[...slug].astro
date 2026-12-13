@@ -26,11 +26,15 @@ function formatDate(date: Date) {
 <BaseLayout title={`${entry.data.title} — TIL`}>
   <article>
     <header class="til-header">
-      <a href="/til/" class="back-link">← TIL</a>
+      <a href="/til/" class="back-link">
+        ← TIL
+      </a>
       <div class="til-meta">
         <time class="til-date">{formatDate(entry.data.date)}</time>
         <div class="tag-row">
-          {entry.data.tags.map((tag: string) => <TagPill label={tag} />)}
+          {entry.data.tags.map((tag: string) => (
+            <TagPill label={tag} />
+          ))}
         </div>
       </div>
       <h1 class="til-title">{entry.data.title}</h1>

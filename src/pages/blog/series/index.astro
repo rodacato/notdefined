@@ -47,43 +47,41 @@ const seriesList = [...seriesMap.entries()]
     description="Hilos de posts pensados para leerse en orden, cada uno con su propósito."
   />
 
-  {
-    seriesList.length === 0 ? (
-      <p class="empty">No hay series todavía.</p>
-    ) : (
-      <ul class="series-grid">
-        {seriesList.map(({ name, posts, thesis, status, minutes }) => (
-          <li class="series-card fade-in-item">
-            <a
-              href={`/blog/series/${encodeURIComponent(name)}/`}
-              class="series-link"
-            >
-              <div class="series-head">
-                <h2 class="series-name">{name}</h2>
-                {status && (
-                  <span class={`series-status series-status-${status}`}>
-                    {statusLabel[status]}
-                  </span>
-                )}
-              </div>
-              {thesis && <p class="series-thesis">{thesis}</p>}
-              <ol class="series-parts">
-                {posts.map((post) => (
-                  <li>
-                    <span class="part-title">{post.data.title}</span>
-                  </li>
-                ))}
-              </ol>
-              <p class="series-meta">
-                {posts.length} parte{posts.length !== 1 ? 's' : ''} · {minutes}{' '}
-                min de lectura
-              </p>
-            </a>
-          </li>
-        ))}
-      </ul>
-    )
-  }
+  {seriesList.length === 0 ? (
+    <p class="empty">No hay series todavía.</p>
+  ) : (
+    <ul class="series-grid">
+      {seriesList.map(({ name, posts, thesis, status, minutes }) => (
+        <li class="series-card fade-in-item">
+          <a
+            href={`/blog/series/${encodeURIComponent(name)}/`}
+            class="series-link"
+          >
+            <div class="series-head">
+              <h2 class="series-name">{name}</h2>
+              {status && (
+                <span class={`series-status series-status-${status}`}>
+                  {statusLabel[status]}
+                </span>
+              )}
+            </div>
+            {thesis && <p class="series-thesis">{thesis}</p>}
+            <ol class="series-parts">
+              {posts.map((post) => (
+                <li>
+                  <span class="part-title">{post.data.title}</span>
+                </li>
+              ))}
+            </ol>
+            <p class="series-meta">
+              {posts.length} parte{posts.length !== 1 ? 's' : ''} · {minutes}{' '}
+              min de lectura
+            </p>
+          </a>
+        </li>
+      ))}
+    </ul>
+  )}
 </BaseLayout>
 
 <style>

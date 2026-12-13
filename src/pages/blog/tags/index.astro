@@ -30,16 +30,14 @@ const tags = [...tagMap.entries()].sort(
   />
 
   <div class="tag-grid">
-    {
-      tags.map(([tag, count]) => (
-        <a href={`/blog/tags/${tag}/`} class="tag-card">
-          <span class="tag-name">{tag}</span>
-          <span class="tag-count">
-            {count} post{count !== 1 ? 's' : ''}
-          </span>
-        </a>
-      ))
-    }
+    {tags.map(([tag, count]) => (
+      <a href={`/blog/tags/${tag}/`} class="tag-card">
+        <span class="tag-name">{tag}</span>
+        <span class="tag-count">
+          {count} post{count !== 1 ? 's' : ''}
+        </span>
+      </a>
+    ))}
   </div>
 </BaseLayout>
 

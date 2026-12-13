@@ -65,48 +65,45 @@ function formatDate(date: Date) {
     backLabel="← Todas las series"
     label={meta ? statusLabel[meta.status] : 'Series'}
     title={series}
-    description={meta?.thesis ??
-      `${posts.length} parte${posts.length !== 1 ? 's' : ''} · En orden de lectura`}
+    description={
+      meta?.thesis ??
+      `${posts.length} parte${posts.length !== 1 ? 's' : ''} · En orden de lectura`
+    }
   />
 
   <p class="series-lead">
-    {posts.length} parte{posts.length !== 1 ? 's' : ''} · {totalMin} min de lectura
-    · En orden
+    {posts.length} parte{posts.length !== 1 ? 's' : ''} · {totalMin} min de
+    lectura · En orden
   </p>
 
   <CardList as="ol" class="series-list">
-    {
-      posts.map((post, i) => (
-        <li class="card-list-item">
-          <a href={`/blog/${post.id}/`} class="post-link">
-            <span class="part-num">{i + 1}</span>
-            <div class="post-meta">
-              <h2 class="post-title">{post.data.title}</h2>
-              <p class="post-desc">{post.data.description}</p>
-            </div>
-            <div class="post-right">
-              <span class="post-date">{formatDate(post.data.pubDate)}</span>
-              <span class="read-time">{readingTime(post.body)} min</span>
-            </div>
-          </a>
-        </li>
-      ))
-    }
+    {posts.map((post, i) => (
+      <li class="card-list-item">
+        <a href={`/blog/${post.id}/`} class="post-link">
+          <span class="part-num">{i + 1}</span>
+          <div class="post-meta">
+            <h2 class="post-title">{post.data.title}</h2>
+            <p class="post-desc">{post.data.description}</p>
+          </div>
+          <div class="post-right">
+            <span class="post-date">{formatDate(post.data.pubDate)}</span>
+            <span class="read-time">{readingTime(post.body)} min</span>
+          </div>
+        </a>
+      </li>
+    ))}
   </CardList>
 
   <nav class="series-footer" aria-label="Navegación entre series">
-    {
-      next && (
-        <a
-          href={`/blog/series/${encodeURIComponent(next)}/`}
-          class="next-series"
-        >
-          <span class="next-label">Sigue con</span>
-          <span class="next-name">{next} →</span>
-        </a>
-      )
-    }
-    <a href="/blog/series/" class="all-series">Todas las series</a>
+    {next && (
+      <a href={`/blog/series/${encodeURIComponent(next)}/`} class="next-series">
+        <span class="next-label">Sigue con</span>
+        <span class="next-name">{next} →</span>
+      </a>
+    )}
+    <a href="/blog/series/" class="all-series">
+      Todas las series
+    </a>
   </nav>
 </BaseLayout>
 

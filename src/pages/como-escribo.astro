@@ -59,18 +59,16 @@ const steps = [
     <h2 class="how-section">El proceso</h2>
 
     <ol class="chain">
-      {
-        steps.map((step, i) => (
-          <li class="chain-step fade-in-item">
-            <span class="chain-node" aria-hidden="true">
-              {i + 1}
-            </span>
-            <div class="chain-body">
-              <strong>{step.title}.</strong> {step.body}
-            </div>
-          </li>
-        ))
-      }
+      {steps.map((step, i) => (
+        <li class="chain-step fade-in-item">
+          <span class="chain-node" aria-hidden="true">
+            {i + 1}
+          </span>
+          <div class="chain-body">
+            <strong>{step.title}.</strong> {step.body}
+          </div>
+        </li>
+      ))}
     </ol>
 
     <h2 class="how-section">Qué es mío y qué es asistido</h2>
@@ -136,8 +134,11 @@ const steps = [
       <a
         href="https://github.com/rodacato/notdefined/blob/master/docs/editorial/ghostwriter.md"
         target="_blank"
-        rel="noopener noreferrer">el repo del sitio</a
-      >. Si te sirve para armar el tuyo, agarra lo que necesites.
+        rel="noopener noreferrer"
+      >
+        el repo del sitio
+      </a>
+      . Si te sirve para armar el tuyo, agarra lo que necesites.
     </p>
   </section>
 </BaseLayout>

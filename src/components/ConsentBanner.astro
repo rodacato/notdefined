@@ -4,36 +4,34 @@ import { analytics } from '../data/site';
 const enabled = Boolean(analytics.gaId) && import.meta.env.PROD;
 ---
 
-{
-  enabled && (
-    <div
-      id="consent-bar"
-      class="consent-bar"
-      role="region"
-      aria-label="Consentimiento de cookies"
-      hidden
-    >
-      <span class="consent-icon" aria-hidden="true">
-        🍪
-      </span>
-      <p class="consent-text">
-        Este sitio usa cookies para mejorar tu experiencia.
-      </p>
-      <div class="consent-actions">
-        <button
-          id="consent-reject"
-          class="consent-btn consent-btn-ghost"
-          type="button"
-        >
-          Rechazar
-        </button>
-        <button id="consent-accept" class="consent-btn" type="button">
-          Aceptar
-        </button>
-      </div>
+{enabled && (
+  <div
+    id="consent-bar"
+    class="consent-bar"
+    role="region"
+    aria-label="Consentimiento de cookies"
+    hidden
+  >
+    <span class="consent-icon" aria-hidden="true">
+      🍪
+    </span>
+    <p class="consent-text">
+      Este sitio usa cookies para mejorar tu experiencia.
+    </p>
+    <div class="consent-actions">
+      <button
+        id="consent-reject"
+        class="consent-btn consent-btn-ghost"
+        type="button"
+      >
+        Rechazar
+      </button>
+      <button id="consent-accept" class="consent-btn" type="button">
+        Aceptar
+      </button>
     </div>
-  )
-}
+  </div>
+)}
 
 <style>
   .consent-bar {

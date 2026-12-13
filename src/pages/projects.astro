@@ -39,102 +39,100 @@ const writingFor = (project: CollectionEntry<'projects'>) =>
   />
 
   <div class="projects-grid">
-    {
-      projects.map((project, i) => {
-        const { data } = project;
-        const writing = writingFor(project);
-        const extraStack = data.stack.slice(VISIBLE_STACK);
-        return (
-          <article
-            class="project-card fade-in-item"
-            style={`--accent: ${data.accent ?? '#6366f1'}`}
-          >
-            {data.image && (
-              <img
-                class="project-shot"
-                src={data.image}
-                alt={`Captura de ${data.name}`}
-                loading={i === 0 ? 'eager' : 'lazy'}
-              />
+    {projects.map((project, i) => {
+      const { data } = project;
+      const writing = writingFor(project);
+      const extraStack = data.stack.slice(VISIBLE_STACK);
+      return (
+        <article
+          class="project-card fade-in-item"
+          style={`--accent: ${data.accent ?? '#6366f1'}`}
+        >
+          {data.image && (
+            <img
+              class="project-shot"
+              src={data.image}
+              alt={`Captura de ${data.name}`}
+              loading={i === 0 ? 'eager' : 'lazy'}
+            />
+          )}
+
+          <div class="project-body">
+            <div class="project-head">
+              <span class="project-icon" aria-hidden={!data.icon}>
+                {data.icon ? (
+                  <img src={data.icon} alt="" />
+                ) : (
+                  data.name.charAt(0)
+                )}
+              </span>
+              <div class="project-id">
+                <h2 class="project-name">{data.name}</h2>
+                <p class="project-tagline">{data.tagline}</p>
+              </div>
+            </div>
+
+            {data.why && <p class="project-why">{data.why}</p>}
+            <p class="project-desc">{data.product}</p>
+
+            <div class="project-pills">
+              {data.stack.slice(0, VISIBLE_STACK).map((item: string) => (
+                <TagPill label={item} />
+              ))}
+            </div>
+
+            {writing.length > 0 && (
+              <div class="project-writing">
+                <p class="project-writing-label">Escribí sobre esto</p>
+                <ul>
+                  {writing.map((post) => (
+                    <li>
+                      <a href={post.href}>{post.title}</a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             )}
 
-            <div class="project-body">
-              <div class="project-head">
-                <span class="project-icon" aria-hidden={!data.icon}>
-                  {data.icon ? (
-                    <img src={data.icon} alt="" />
-                  ) : (
-                    data.name.charAt(0)
-                  )}
-                </span>
-                <div class="project-id">
-                  <h2 class="project-name">{data.name}</h2>
-                  <p class="project-tagline">{data.tagline}</p>
-                </div>
-              </div>
-
-              {data.why && <p class="project-why">{data.why}</p>}
-              <p class="project-desc">{data.product}</p>
-
-              <div class="project-pills">
-                {data.stack.slice(0, VISIBLE_STACK).map((item: string) => (
-                  <TagPill label={item} />
-                ))}
-              </div>
-
-              {writing.length > 0 && (
-                <div class="project-writing">
-                  <p class="project-writing-label">Escribí sobre esto</p>
-                  <ul>
-                    {writing.map((post) => (
-                      <li>
-                        <a href={post.href}>{post.title}</a>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              )}
-
-              <div class="project-actions">
+            <div class="project-actions">
+              <a
+                href={data.site ?? data.repo}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-cta"
+              >
+                {data.site ? 'Ver el sitio' : 'Ver en GitHub'} ↗
+              </a>
+              {data.site && data.repo !== data.site && (
                 <a
-                  href={data.site ?? data.repo}
+                  href={data.repo}
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="project-cta"
+                  class="project-ext"
+                  aria-label={`${data.name} en GitHub`}
                 >
-                  {data.site ? 'Ver el sitio' : 'Ver en GitHub'} ↗
+                  GitHub ↗
                 </a>
-                {data.site && data.repo !== data.site && (
-                  <a
-                    href={data.repo}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="project-ext"
-                    aria-label={`${data.name} en GitHub`}
-                  >
-                    GitHub ↗
-                  </a>
+              )}
+            </div>
+
+            <details class="project-more">
+              <summary>Ver detalles</summary>
+              <div class="project-more-body">
+                <p class="project-tech">{data.technical}</p>
+                {extraStack.length > 0 && (
+                  <div class="project-pills">
+                    {extraStack.map((item: string) => (
+                      <TagPill label={item} />
+                    ))}
+                  </div>
                 )}
               </div>
-
-              <details class="project-more">
-                <summary>Ver detalles</summary>
-                <div class="project-more-body">
-                  <p class="project-tech">{data.technical}</p>
-                  {extraStack.length > 0 && (
-                    <div class="project-pills">
-                      {extraStack.map((item: string) => (
-                        <TagPill label={item} />
-                      ))}
-                    </div>
-                  )}
-                </div>
-              </details>
-            </div>
-          </article>
-        );
-      })
-    }
+            </details>
+          </div>
+        </article>
+      );
+    })}
   </div>
 
   <aside class="labs-cta">
@@ -146,7 +144,9 @@ const writingFor = (project: CollectionEntry<'projects'>) =>
         juguetes técnicos.
       </p>
     </div>
-    <a href="/lab/" class="labs-cta-btn">Ir a Labs →</a>
+    <a href="/lab/" class="labs-cta-btn">
+      Ir a Labs →
+    </a>
   </aside>
 </BaseLayout>
 

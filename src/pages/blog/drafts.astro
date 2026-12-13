@@ -29,39 +29,39 @@ function formatDate(date: Date) {
     description="Borradores en progreso. Esta página no aparece en la navegación del sitio."
   >
     <div slot="actions" class="header-actions">
-      <a href="/blog/" class="action-link">← Volver al blog</a>
+      <a href="/blog/" class="action-link">
+        ← Volver al blog
+      </a>
     </div>
   </PageHeader>
 
-  {
-    drafts.length === 0 ? (
-      <p class="empty">No hay borradores por ahora.</p>
-    ) : (
-      <CardList>
-        {drafts.map((post) => (
-          <li class="card-list-item">
-            <a href={`/blog/${post.id}/`} class="post-link">
-              <div class="post-header-row">
-                <span class="draft-badge">DRAFT</span>
-                <h2 class="post-title">{post.data.title}</h2>
+  {drafts.length === 0 ? (
+    <p class="empty">No hay borradores por ahora.</p>
+  ) : (
+    <CardList>
+      {drafts.map((post) => (
+        <li class="card-list-item">
+          <a href={`/blog/${post.id}/`} class="post-link">
+            <div class="post-header-row">
+              <span class="draft-badge">DRAFT</span>
+              <h2 class="post-title">{post.data.title}</h2>
+            </div>
+            <p class="post-desc">{post.data.description}</p>
+            <div class="post-footer">
+              <div class="tag-row">
+                {post.data.tags.map((tag: string) => (
+                  <TagPill label={tag} />
+                ))}
               </div>
-              <p class="post-desc">{post.data.description}</p>
-              <div class="post-footer">
-                <div class="tag-row">
-                  {post.data.tags.map((tag: string) => (
-                    <TagPill label={tag} />
-                  ))}
-                </div>
-                <span class="post-meta">
-                  {formatDate(post.data.pubDate)} · {readingTime(post.body)} min
-                </span>
-              </div>
-            </a>
-          </li>
-        ))}
-      </CardList>
-    )
-  }
+              <span class="post-meta">
+                {formatDate(post.data.pubDate)} · {readingTime(post.body)} min
+              </span>
+            </div>
+          </a>
+        </li>
+      ))}
+    </CardList>
+  )}
 </BaseLayout>
 
 <style>

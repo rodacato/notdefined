@@ -180,23 +180,39 @@ const sources = [
         Pasamos años frente a una pantalla desgastando la vista, y diseñamos
         como si todos los ojos fueran los nuestros. Este experimento voltea la
         cámara:
-        <strong>¿cómo se ve tu sitio con otra visión?</strong> Por default carga el
-        post que acompaña este lab — con ejemplos hechos a propósito para que cada
-        condición se note. Puedes probar cualquier URL que se deje embeber.
+        <strong>¿cómo se ve tu sitio con otra visión?</strong> Por default carga
+        el post que acompaña este lab — con ejemplos hechos a propósito para que
+        cada condición se note. Puedes probar cualquier URL que se deje embeber.
       </p>
 
       <aside class="start-note">
         <span class="start-note-tag">Nota honesta</span>
-        Esto es una aproximación para videntes, no un diagnóstico ni un sustituto
-        de probar con personas reales. Cada condición usa los estadios de una escala
-        clínica real (abajo, en Research y fuentes), pero el filtro es una recreación
-        visual, no una medición. Evaluado a mediados de 2026.
+        Esto es una aproximación para videntes, no un diagnóstico ni un
+        sustituto de probar con personas reales. Cada condición usa los estadios
+        de una escala clínica real (abajo, en Research y fuentes), pero el
+        filtro es una recreación visual, no una medición. Evaluado a mediados de
+        2026.
       </aside>
 
       <dl class="start-keys">
-        <div><dt><kbd>1</kbd>–<kbd>9</kbd></dt><dd>cambiar condición</dd></div>
-        <div><dt><kbd>c</kbd></dt><dd>abrir / cerrar controles</dd></div>
-        <div><dt><kbd>Esc</kbd> / back</dt><dd>volver a esta pantalla</dd></div>
+        <div>
+          <dt>
+            <kbd>1</kbd>–<kbd>9</kbd>
+          </dt>
+          <dd>cambiar condición</dd>
+        </div>
+        <div>
+          <dt>
+            <kbd>c</kbd>
+          </dt>
+          <dd>abrir / cerrar controles</dd>
+        </div>
+        <div>
+          <dt>
+            <kbd>Esc</kbd> / back
+          </dt>
+          <dd>volver a esta pantalla</dd>
+        </div>
       </dl>
       <p class="start-focus-note">
         Con una URL externa, si los atajos dejan de responder, da click en la
@@ -207,7 +223,9 @@ const sources = [
         <button id="begin" class="btn btn-primary btn-big" type="button">
           Comenzar
         </button>
-        <a href="/lab/" class="start-back">← Volver a labs</a>
+        <a href="/lab/" class="start-back">
+          ← Volver a labs
+        </a>
       </div>
 
       <details class="research">
@@ -221,16 +239,14 @@ const sources = [
           clínica calibrada.
         </p>
         <ul class="research-list">
-          {
-            sources.map((s) => (
-              <li>
-                <a href={s.href} target="_blank" rel="noopener noreferrer">
-                  {s.label}
-                </a>
-                <span>{s.note}</span>
-              </li>
-            ))
-          }
+          {sources.map((s) => (
+            <li>
+              <a href={s.href} target="_blank" rel="noopener noreferrer">
+                {s.label}
+              </a>
+              <span>{s.note}</span>
+            </li>
+          ))}
         </ul>
       </details>
     </div>
@@ -248,9 +264,9 @@ const sources = [
     <div id="blind" class="blind" hidden>
       <div id="blind-unavailable" class="blind-msg" hidden>
         <p>
-          El modo <strong>Sin visión</strong> solo funciona con contenido de este
-          sitio. La Same-Origin Policy sella el DOM de un iframe de otro origen, y
-          el lector necesita leer ese texto para narrarlo.
+          El modo <strong>Sin visión</strong> solo funciona con contenido de
+          este sitio. La Same-Origin Policy sella el DOM de un iframe de otro
+          origen, y el lector necesita leer ese texto para narrarlo.
         </p>
         <button id="blind-load-post" class="btn btn-primary" type="button">
           Cargar el post
@@ -262,11 +278,22 @@ const sources = [
           Cargando…
         </p>
         <ul class="blind-keys">
-          <li><kbd>↑</kbd><kbd>↓</kbd> leer</li>
-          <li><kbd>H</kbd> encabezados</li>
-          <li><kbd>K</kbd> enlaces</li>
-          <li><kbd>Enter</kbd> abrir enlace</li>
-          <li><kbd>Esc</kbd> salir</li>
+          <li>
+            <kbd>↑</kbd>
+            <kbd>↓</kbd> leer
+          </li>
+          <li>
+            <kbd>H</kbd> encabezados
+          </li>
+          <li>
+            <kbd>K</kbd> enlaces
+          </li>
+          <li>
+            <kbd>Enter</kbd> abrir enlace
+          </li>
+          <li>
+            <kbd>Esc</kbd> salir
+          </li>
         </ul>
         <p class="blind-note">
           No es NVDA ni VoiceOver — es una aproximación para sentir el problema.
@@ -282,8 +309,12 @@ const sources = [
       aria-controls="drawer"
       hidden
     >
-      <span id="badge" aria-live="polite">Visión típica</span>
-      <span class="handle-icon" aria-hidden="true">«</span>
+      <span id="badge" aria-live="polite">
+        Visión típica
+      </span>
+      <span class="handle-icon" aria-hidden="true">
+        «
+      </span>
     </button>
 
     <aside id="drawer" class="drawer" aria-label="Controles del lab">
@@ -306,7 +337,9 @@ const sources = [
       </button>
 
       <form id="url-form" class="drawer-block">
-        <label class="drawer-label" for="url">URL a simular</label>
+        <label class="drawer-label" for="url">
+          URL a simular
+        </label>
         <input
           id="url"
           class="url-input"
@@ -316,33 +349,35 @@ const sources = [
           placeholder="https://notdefined.dev"
         />
         <div class="url-actions">
-          <button class="btn btn-primary" type="submit">Cargar</button>
-          <button id="reset-url" class="btn" type="button">El post</button>
+          <button class="btn btn-primary" type="submit">
+            Cargar
+          </button>
+          <button id="reset-url" class="btn" type="button">
+            El post
+          </button>
         </div>
       </form>
 
       <fieldset class="drawer-block conditions">
         <legend class="drawer-label">Condición visual</legend>
-        {
-          conditions.map((c, i) => (
-            <label class="condition">
-              <input
-                type="radio"
-                name="condition"
-                value={c.id}
-                data-label={c.label}
-                data-blurb={c.blurb}
-                data-steps={JSON.stringify(c.steps)}
-                data-type={c.id}
-                data-prevalence={c.prevalence ?? ''}
-                data-scale={c.scale ?? ''}
-                checked={i === 0}
-              />
-              <kbd>{i + 1}</kbd>
-              <span>{c.label}</span>
-            </label>
-          ))
-        }
+        {conditions.map((c, i) => (
+          <label class="condition">
+            <input
+              type="radio"
+              name="condition"
+              value={c.id}
+              data-label={c.label}
+              data-blurb={c.blurb}
+              data-steps={JSON.stringify(c.steps)}
+              data-type={c.id}
+              data-prevalence={c.prevalence ?? ''}
+              data-scale={c.scale ?? ''}
+              checked={i === 0}
+            />
+            <kbd>{i + 1}</kbd>
+            <span>{c.label}</span>
+          </label>
+        ))}
       </fieldset>
 
       <div id="stage-block" class="drawer-block" hidden>
@@ -375,7 +410,8 @@ const sources = [
         <feColorMatrix
           id="cvd-matrix"
           type="matrix"
-          values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1 0"></feColorMatrix>
+          values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1 0"
+        ></feColorMatrix>
       </filter>
     </defs>
   </svg>
