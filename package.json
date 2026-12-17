@@ -27,7 +27,7 @@
     "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "^3.7.7",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.4.14",
+    "astro": "^7.5.0",
     "tailwindcss": "^4.3.3"
   },
   "devDependencies": {
@@ -42,7 +42,7 @@
     "prettier-plugin-astro": "^1.1.2",
     "start-server-and-test": "^3.0.13",
     "typescript": "^5.8.2",
-    "typescript-eslint": "^8.74.0"
+    "typescript-eslint": "^8.75.0"
   },
   "overrides": {
     "re2js": "~2.8.7"
