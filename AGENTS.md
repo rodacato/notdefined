@@ -95,24 +95,15 @@ Reglas: la tabla de proyectos del README se mantiene en ~4 flagships; no dupliqu
 
 ---
 
-## GitHub Project safety
+## Seguridad del board
 
-El workflow editorial corre en un **Project v2 privado** a nivel de usuario (`rodacato`) con **solo draft items**. Los items viven dentro del Project, **no como issues en ningún repo**. El repo público `rodacato/notdefined` debe tener **cero issues internos**.
+El workflow editorial corre en un **board privado** ([unpivotal](https://github.com/rodacato/unpivotal)), en el proyecto `notdefined`. Las ideas viven ahí como historias, **no como issues en ningún repo**. El repo público `rodacato/notdefined` debe tener **cero issues internos**.
 
 **Acciones prohibidas:**
-- `gh issue create -R rodacato/notdefined ...` — crea issue público, expone el contenido.
-- "Convert to issue" en la UI del Project apuntando al repo público — misma fuga, cerrar el issue después NO lo oculta.
-- Toggle del Project de Private → Public — expone todos los drafts.
-- Agregar linked items que apunten a issues de `rodacato/notdefined` (esos issues ya son públicos).
+- `gh issue create -R rodacato/notdefined ...` — crea un issue público y expone el contenido.
+- Pasar una historia a issue en el repo público — misma fuga; cerrar el issue después NO lo oculta.
 
-**Acciones seguras (defaults):**
-
-| Necesitas | gh CLI |
-|-----------|--------|
-| Crear idea / draft | `gh project item-create <N> --owner rodacato --title "..." --body "..."` |
-| Listar items del Project | `gh project item-list <N> --owner rodacato` |
-| Editar campo (Status, Type, etc.) | `gh project item-edit --id <ITEM_ID> --field-id <F_ID> --single-select-option-id <OPT_ID>` |
-| Borrar item | `gh project item-delete --id <ITEM_ID>` |
+**Acciones seguras (defaults):** crear, leer, editar y mover historias en el board, desde su web o con su servidor MCP.
 
 **Check de fuga:** `npm run check:project` lista issues del repo público. Debería estar vacío salvo issues externos legítimos filed por lectores.
 
@@ -134,7 +125,7 @@ El workflow editorial corre en un **Project v2 privado** a nivel de usuario (`ro
 
 | Recurso | Propósito |
 |---------|-----------|
-| GitHub Project v2 privado [`rodacato/projects/7`](https://github.com/users/rodacato/projects/7) | Ideas de posts (draft items) — contexto, ángulo, experto sugerido, preguntas pendientes. Solo Adrian tiene acceso. |
+| Board privado en [unpivotal](https://github.com/rodacato/unpivotal), proyecto `notdefined` | Ideas de posts (historias) — contexto, ángulo, experto sugerido, preguntas pendientes. Solo Adrian tiene acceso. |
 
 ### Vision y arquitectura
 

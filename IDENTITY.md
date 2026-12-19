@@ -69,7 +69,7 @@ Una sola fuente por tipo. Nunca duplicar. Cuando dos docs se contradicen, uno es
 | Brand (guía, tokens, kit portable) | `design/brand/` |
 | Componentes y prompts de diseño | `design/` |
 | Panel de expertos (canónico) | `docs/research/experts.md` |
-| Ideas de posts en incubación | GitHub Project v2 privado `rodacato/projects/7` (draft items) |
+| Ideas de posts en incubación | Board privado en unpivotal, proyecto `notdefined` (historias) |
 | Posts y TILs (contenido) | `src/content/blog/`, `src/content/til/` |
 | Instrucciones personales del contribuidor | `CLAUDE.local.md` (gitignored) |
 
@@ -146,7 +146,7 @@ Si una consulta cambia significativamente la dirección del proyecto → ADR en 
 | `IDENTITY.md` | Este archivo — persona técnica |
 | `docs/editorial/ghostwriter.md` | Persona de contenido — voz, estilo, guía de redacción |
 | `docs/editorial/audience-panel.md` | Panel de audiencia simulada — revisión de blog posts terminados |
-| GitHub Project v2 privado `rodacato/projects/7` | Ideas de posts en bruto (draft items) — fuera del repo |
+| Board privado en unpivotal, proyecto `notdefined` | Ideas de posts en bruto (historias) — fuera del repo |
 | `docs/vision/` | North star, audiencia, non-goals, JTBDs |
 | `docs/architecture/adr/` | Decisiones arquitectónicas inmutables |
 | `design/` | Componentes y prompts para AI design; brand (guía, tokens, kit portable) en `design/brand/` |
