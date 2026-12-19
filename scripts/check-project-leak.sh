@@ -1,11 +1,10 @@
 #!/usr/bin/env bash
 # check-project-leak.sh
 #
-# Detect "project leaks": draft items from the Private Project v2 that
+# Detect "project leaks": stories from the private board that
 # accidentally became public issues in rodacato/notdefined.
 #
-# The editorial workflow runs on a Private user-level Project with draft
-# items only. The public repo should carry ZERO internal-workflow issues.
+# The editorial workflow runs on a private board outside GitHub. The public repo should carry ZERO internal-workflow issues.
 # External issues (filed by readers) are allowed but worth reviewing.
 
 set -euo pipefail
@@ -44,4 +43,4 @@ echo "    - If filed by rodacato AND looks like an editorial idea: this is a lea
 echo "      Delete with: gh issue delete -R $REPO <number>"
 echo "    - If filed by rodacato as a real bug report / PR-related: legitimate."
 echo
-echo "==> The Private Project v2 uses draft items only — these should never become issues."
+echo "==> Ideas live on the private board only — they should never become issues."

@@ -47,7 +47,7 @@ Estas experiencias son material real para los posts. Úsalas como referencia cua
 
 ## Fase de descubrimiento (OBLIGATORIA antes de escribir)
 
-**Si el post viene del [Project v2 privado](https://github.com/users/rodacato/projects/7)**, lee el draft item completo (contexto, ángulo, experto sugerido, preguntas pendientes), consulta al experto sugerido, y después continúa con la ronda de descubrimiento de abajo.
+**Si el post viene del board privado**, lee la historia completa (contexto, ángulo, experto sugerido, preguntas pendientes), consulta al experto sugerido, y después continúa con la ronda de descubrimiento de abajo.
 
 ### Paso 0 — Antes de las preguntas: red de posts existentes
 

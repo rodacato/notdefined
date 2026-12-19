@@ -54,9 +54,6 @@ container layer. The editor extensions in `customizations` are only the editor s
 - Never pass it through the environment (`local.env` or Compose): an environment variable
   beats the stored login, shows up in `docker inspect`, and survives in the container's
   configuration.
-- GitHub Projects owned by a user account are out of reach for fine-grained tokens. If you work
-  a board from here, use a separate classic token with only `project`, `read:org` and
-  `read:discussion` for it, never a wider one.
 - On Windows, `initializeCommand` runs under `cmd.exe`; without Git for Windows' `sh` on the
   `PATH` no `.host.env` is written and the `GITHUB_*` values have to go in `local.env`. In
   Codespaces, Codespaces provides its own `GITHUB_TOKEN` and the login above is not needed.
