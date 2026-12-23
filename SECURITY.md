@@ -14,5 +14,4 @@ prefer otherwise.
 The source in this repository and the site it builds, [notdefined.dev](https://notdefined.dev). Only
 `master` is supported: the site is rebuilt from it on every push, so there are no older releases to patch.
 
-Out of scope: the third-party services the site links to or embeds, and the interactive guides under
-`public/guias/`, which are self-contained exported artifacts. Report those to their own authors.
+Out of scope: the third-party services the site links to or embeds. Report those to their own authors.

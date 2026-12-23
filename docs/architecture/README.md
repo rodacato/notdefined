@@ -15,6 +15,9 @@ The site is intentionally simple — a static Astro site with content collection
 | [0002](adr/0002-draft-preview-route.md) | Drafts visible via `/blog/drafts/` route | accepted |
 | [0003](adr/0003-content-collections-as-source-of-truth.md) | Content lives in Astro Content Collections | accepted |
 | [0004](adr/0004-visual-effects-system.md) | Visual effects system (dot grid, parallax, glow) | accepted |
+| [0005](adr/0005-interactive-guides-collection.md) | Interactive guides as a fourth content type | superseded by 0007 |
+| [0006](adr/0006-guide-collections-and-polyglot-levels.md) | Guide collections, and CEFR levels for Polyglot | superseded by 0007 |
+| [0007](adr/0007-guides-leave-the-site.md) | The interactive guides leave the site | accepted |
 
 ---
 

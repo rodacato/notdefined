@@ -1,7 +1,7 @@
 # 0005 — Interactive guides as a fourth content type
 
 Date: 2026-07-10
-Status: accepted
+Status: superseded by [0007](0007-guides-leave-the-site.md)
 
 ## Context
 
