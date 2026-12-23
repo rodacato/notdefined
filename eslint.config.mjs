@@ -17,8 +17,6 @@ export default tseslint.config(
     },
   },
   {
-    // public/guias holds self-contained artifacts exported from Claude Design
-    // — vendored code with its own contract, not the site's toolchain.
-    ignores: ['dist/**', '.astro/**', 'node_modules/**', 'public/guias/**'],
+    ignores: ['dist/**', '.astro/**', 'node_modules/**'],
   },
 );

@@ -1,7 +1,7 @@
 # 0006 — Guide collections, and CEFR levels for Polyglot
 
 Date: 2026-07-18
-Status: accepted
+Status: superseded by [0007](0007-guides-leave-the-site.md)
 
 ## Context
 
