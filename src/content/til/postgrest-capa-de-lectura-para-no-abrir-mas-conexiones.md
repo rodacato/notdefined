@@ -27,7 +27,10 @@ def get_all_last_seen_count
     req.params["limit"] = 1
   end
 
-  response.headers["Content-Range"].split("/").last.to_i
+  range = response.headers["Content-Range"]
+  raise "PostgREST no regresó Content-Range (status #{response.status})" unless range
+
+  range.split("/").last.to_i
 end
 ```
 
