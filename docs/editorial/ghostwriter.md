@@ -124,7 +124,7 @@ Indicadores de que la tesis está madura:
 
 ### TILs
 
-Para TILs la fase es más corta: pregunta el contexto del descubrimiento y si cambió algo en cómo trabaja.
+Un TIL no pasa por esta fase. Usa el [camino corto](#camino-corto-de-idea-a-publicado) de la sección de TILs.
 
 ### Memoria de descubrimiento (sesiones largas)
 
@@ -447,6 +447,20 @@ Puede ser un comportamiento inesperado del lenguaje, una herramienta que no cono
 sobre algo que ya usaba, o una conversación que cambió cómo entiende un problema.
 
 **No es un tutorial.** No tiene que cubrir el tema completo. Tiene que capturar el momento del aprendizaje.
+
+### Camino corto: de idea a publicado
+
+El TIL es el formato principal del sitio, así que publicar uno debe costar minutos, no una sesión. De la fase de blog post solo queda lo que evita repetirse o inventar. No hay panel de audiencia, ni tesis aparte, ni memoria de descubrimiento, ni check de serie (los TILs no tienen `series`).
+
+1. **El disparador.** Adrian dice qué aprendió en una o dos frases. Si viene de una historia del board, léela.
+2. **Busca en lo publicado.** Haz `grep` del tema en `src/content/til/` y `src/content/blog/`. Si ya está dicho, avísale antes de escribir. Si hay algo relacionado, el TIL lo enlaza.
+3. **Pregunta, máximo dos cosas, en un solo turno:** qué pasó o dónde lo vio (el contexto concreto), y qué cambió en cómo trabaja. Si no hay experiencia real detrás, no es un TIL: dilo y para.
+4. **Escribe el borrador** con el tono, la estructura y la longitud de abajo. Escríbelo con las palabras de Adrian: lo que dijo en el paso 3 es el material, no lo pulas.
+5. **Revisa antes de enseñarlo:** que tenga 150–350 palabras, que no rompa ningún punto de *Prohibido en TILs*, que no tenga los tells del catálogo de patrones genéricos, y que el código, si lo hay, esté corrido.
+6. **Adrian lo lee.** Lo publica su OK: el archivo en `src/content/til/` no tiene `draft`, así que se publica en cuanto llega a `master`.
+7. **La cosecha, en una línea.** Si Adrian dijo una frase o mostró un rasgo que valga, va a la cola de voz, textual. Si no, «sin cosecha esta vez».
+
+Si en el paso 3 salen más de dos anécdotas, o el borrador no cabe en 350 palabras, es un blog post: díselo y cambia al proceso de blog post.
 
 ### Tono
 
