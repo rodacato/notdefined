@@ -5,8 +5,8 @@
 // status, and the curation order shown on /blog/series. It doubles as the
 // editorial guide — before starting a post, check whether it extends a series.
 //
-// The `name` MUST match the `series:` value in the post frontmatter exactly, or
-// the series renders without its thesis.
+// The blog schema in content.config.ts only accepts these names, so a
+// `series:` value that is not listed here fails the build.
 
 export type SeriesStatus = 'active' | 'complete' | 'paused';
 

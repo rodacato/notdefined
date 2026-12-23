@@ -1,6 +1,9 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { series } from './data/series';
+
+const seriesNames = series.map((s) => s.name) as [string, ...string[]];
 
 const blogCollection = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/blog' }),
@@ -11,7 +14,7 @@ const blogCollection = defineCollection({
     tags: z.array(z.string()).default([]),
     draft: z.boolean().default(false),
     featured: z.boolean().default(false),
-    series: z.string().optional(),
+    series: z.enum(seriesNames).optional(),
     seriesOrder: z.number().optional(),
     lab: z
       .object({
