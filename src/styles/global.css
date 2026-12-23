@@ -464,6 +464,11 @@ body::before {
   opacity: 1;
 }
 
+/* El header es sticky: sin este margen, un enlace #ancla deja el título debajo de él. */
+:is(h1, h2, h3, h4, h5, h6)[id] {
+  scroll-margin-top: 5.5rem;
+}
+
 /* Foco visible y branded en todo el sitio, no solo el default del navegador. */
 :focus-visible {
   outline: 2px solid var(--color-accent);
