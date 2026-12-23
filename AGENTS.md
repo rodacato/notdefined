@@ -16,7 +16,8 @@ Este archivo es el índice de contexto para agentes AI (Claude Code, Copilot, et
 | Si tu tarea es... | Lee |
 |-------------------|-----|
 | Código, arquitectura, componentes, pipelines, CI, fix de bugs, refactors | [IDENTITY.md](IDENTITY.md) |
-| Redactar o editar posts, TILs, copy del sitio | [docs/editorial/ghostwriter.md](docs/editorial/ghostwriter.md) |
+| Escribir un TIL (el formato principal) | [docs/editorial/ghostwriter.md § Camino corto](docs/editorial/ghostwriter.md#camino-corto-de-idea-a-publicado) |
+| Redactar o editar posts, copy del sitio | [docs/editorial/ghostwriter.md](docs/editorial/ghostwriter.md) |
 | Revisar un blog post terminado con panel de audiencia simulada | [docs/editorial/audience-panel.md](docs/editorial/audience-panel.md) |
 | Consultar al panel de expertos (Core + Situational) | [docs/research/experts.md](docs/research/experts.md) |
 | Diseño visual / generar pantallas con AI design tools | [design/](design/README.md) (brand en [design/brand/](design/brand/README.md)) |
