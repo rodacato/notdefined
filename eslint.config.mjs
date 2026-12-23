@@ -17,6 +17,13 @@ export default tseslint.config(
     },
   },
   {
-    ignores: ['dist/**', '.astro/**', 'node_modules/**'],
+    // .claude/ and .codex/ hold local AI agent homes and worktrees: gitignored, never site code.
+    ignores: [
+      'dist/**',
+      '.astro/**',
+      'node_modules/**',
+      '.claude/**',
+      '.codex/**',
+    ],
   },
 );
