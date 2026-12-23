@@ -64,8 +64,29 @@ function formatDate(date: Date) {
     </p>
   </section>
 
-  <!-- Posts -->
+  <!-- Recent TILs -->
   <section data-parallax="0.02">
+    <div class="section-header">
+      <h2 class="section-label">TIL recientes</h2>
+      <a href="/til/" class="section-link">
+        Ver todos →
+      </a>
+    </div>
+
+    <ul class="post-list">
+      {tils.map((entry, i) => (
+        <li class={`post-list-item fade-in-item${i > 0 ? ' bordered' : ''}`}>
+          <a href={`/til/${entry.id}/`} class="post-link">
+            <span class="post-title">{entry.data.title}</span>
+            <span class="post-date">{formatDate(entry.data.date)}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <!-- Posts -->
+  <section class="posts-section" data-parallax="0.035">
     <div class="section-header">
       <h2 class="section-label">Posts</h2>
       <a href="/blog/" class="section-link">
@@ -89,27 +110,6 @@ function formatDate(date: Date) {
           <a href={`/blog/${post.id}/`} class="post-link">
             <span class="post-title">{post.data.title}</span>
             <span class="post-date">{formatDate(post.data.pubDate)}</span>
-          </a>
-        </li>
-      ))}
-    </ul>
-  </section>
-
-  <!-- Recent TILs -->
-  <section class="til-section" data-parallax="0.035">
-    <div class="section-header">
-      <h2 class="section-label">TIL recientes</h2>
-      <a href="/til/" class="section-link">
-        Ver todos →
-      </a>
-    </div>
-
-    <ul class="post-list">
-      {tils.map((entry, i) => (
-        <li class={`post-list-item fade-in-item${i > 0 ? ' bordered' : ''}`}>
-          <a href={`/til/${entry.id}/`} class="post-link">
-            <span class="post-title">{entry.data.title}</span>
-            <span class="post-date">{formatDate(entry.data.date)}</span>
           </a>
         </li>
       ))}
@@ -310,7 +310,7 @@ function formatDate(date: Date) {
   .section-link:hover {
     opacity: 0.7;
   }
-  .til-section,
+  .posts-section,
   .labs-section {
     margin-top: 3rem;
   }
