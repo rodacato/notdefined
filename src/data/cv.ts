@@ -177,11 +177,11 @@ export const cv = {
       period: 'Apr 2016 – May 2018',
       location: 'San Francisco Bay Area',
       highlights: [
-        'Led the transition to an API-first model for group-payment integrations.',
+        'Led the move to an API-first model for group payments: the Rails app became a modular Sinatra API with a React frontend, as part of API 2.0.',
         'Migrated payments to Stripe Connected Accounts — compliance and efficiency.',
-        'Introduced Domain-Driven Design for the payment domain; Sinatra APIs; XP practices.',
+        'Introduced Domain-Driven Design for the payment domain; XP practices.',
       ],
-      stack: ['Ruby', 'Sinatra', 'Stripe', 'DDD'],
+      stack: ['Ruby on Rails', 'Sinatra', 'React', 'Stripe', 'DDD'],
     },
     {
       company: 'Grupo Regalii (now Arcus, a Mastercard company)',
