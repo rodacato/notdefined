@@ -10,8 +10,8 @@ product: >-
   licencia MIT.
 technical: >-
   Rails 8 con Hotwire y Tailwind 4 sobre PostgreSQL, instalable como PWA. DDD
-  pragmático + arquitectura hexagonal en 6 bounded contexts que solo se cruzan
-  por eventos de dominio. Gateways de datos de mercado (Alpaca, Finnhub,
+  pragmático + arquitectura hexagonal en bounded contexts que se avisan por
+  eventos de dominio. Gateways de datos de mercado (Alpaca, Finnhub,
   CoinGecko, DataBursatil, Banxico y otros) en cadenas con circuit breakers y
   scheduling adaptativo. 2FA con TOTP y un error tracker dentro de la instancia.
 stack:
