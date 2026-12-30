@@ -11,9 +11,9 @@ product: >-
 technical: >-
   Monorepo con frontend React + Vite montado sobre Excalidraw y backend Express
   en Node, PostgreSQL para persistencia. Colaboración en vivo con Socket.IO,
-  escalable entre contenedores vía Redis. El MCP vive en su propio paquete
-  (`@rodacato/drawhaus-mcp`). Deploy con Kamal detrás de Cloudflare Tunnel,
-  calidad con SonarQube por workspace y suite e2e.
+  escalable entre contenedores vía Redis. El MCP corre por HTTP dentro
+  del mismo backend, sin nada que instalar. Deploy con Kamal detrás de
+  Cloudflare Tunnel, calidad con SonarQube por workspace y suite e2e.
 stack:
   - TypeScript
   - React
