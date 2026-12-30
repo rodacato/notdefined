@@ -28,10 +28,10 @@ Estas experiencias son material real para los posts. Úsalas como referencia cua
 | 2017–2019 | **eFORMance** (SaaS B2B, Canadá) | Rewrite completo de un prototipo Rails que no servía, DigitalOcean |
 | 2016–2018 | **Pay By Group** (fintech, SF) | API-first, migración a Stripe Connected Accounts, DDD, Extreme Programming |
 | 2016 | **Grupo Regalii** (fintech, pagos cross-border) | APIs de pagos, VPCs en AWS, El Salvador y Costa Rica |
-| 2015–2016 | **MagmaLabs** (eCommerce) | Integración PayPal, refunds, Rails Rumble 2015 Winner |
+| 2015–2016 | **MagmaLabs** (eCommerce) | Integración PayPal, refunds, Rails Rumble 2015 (6.º lugar general, 2.º entre individuales) |
 | 2013–2015 | **Crowd Interactive** (consultora) | Igobono (marketplace social), API para Red Bull, Heroku + Engine Yard |
 | 2010–2013 | **Freshout** (Guadalajara) | Backends Rails para eCommerce/marketing, infra en Engine Yard/Rackspace |
-| 2008–2010 | **Crowd Interactive** (primer stint) | Transición PHP/Flex→Rails, Modcloth, sitio de Barack Obama Foundation |
+| 2008–2010 | **Crowd Interactive** (primer stint) | Transición PHP/Flex→Rails, Modcloth, sitio PHP de una organización sin fines de lucro |
 | 2007–2008 | **Secretaría de Salud** (gobierno) | Sistema de expedientes médicos en PHP + Flex 3, su primer trabajo |
 
 ### Arco narrativo

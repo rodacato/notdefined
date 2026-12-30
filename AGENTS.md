@@ -88,9 +88,9 @@ Cuando algo cambie aquí, recuerda espejarlo allá:
 | Qué cambió aquí (canónico) | Espejar en `rodacato/rodacato` |
 |---|---|
 | Un flagship en `src/content/projects/<slug>.md` | La fila de una línea en `README.md` → *What I'm Building* |
-| Carrera / experiencia en `src/data/cv.ts` (alimenta `/cv` y `/about`) | `linkedin/experience.md` si se sigue usando para tailoring |
+| Carrera / experiencia en `src/data/cv.ts` (alimenta `/cv` y `/about`) | La línea *Currently* del `README.md` si cambia el trabajo actual |
 | Stack / infra en la sección de stack de `src/pages/about.astro` | `README.md` → *Tech Stack* / *How I Work* si es un cambio de cabecera |
-| Años de experiencia / lane en `src/data/cv.ts` + `src/data/site.ts` | Línea de cabecera del `README.md` + `PROFILE.md` |
+| Años de experiencia / lane en `src/data/cv.ts` + `src/data/site.ts` | Línea de cabecera del `README.md` |
 
 Reglas: la tabla de proyectos del README se mantiene en ~4 flagships; no dupliques descripciones completas (linkea a `/projects`); si corriges un hecho (años, fecha), busca el valor viejo en **ambos** repos. El `AGENTS.md` de `rodacato/rodacato` tiene el checklist completo desde el lado del perfil.
 
