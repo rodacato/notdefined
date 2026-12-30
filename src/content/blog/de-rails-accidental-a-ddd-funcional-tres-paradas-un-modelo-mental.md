@@ -25,7 +25,7 @@ Llegué a Pay By Group cuando la app era un monolito Rails de manual. En su mome
 
 El pedo es que el negocio explotó. Casos de uso nuevos cada semana. Modelos que se cruzaban donde no debían. Y la misma lógica copiada en cinco lugares, siempre con tres diferencias sutiles que nadie recordaba. Lo que empezó como una arquitectura intencional terminó siendo lo que después aprendí a llamar **arquitectura accidental**: funciona, pero agregar cosas se vuelve cada vez más caro.
 
-Por esa misma época apareció React, y el equipo decidió partir el monolito en dos: API en Rails, frontend en React. La idea: avanzar en paralelo, con interfaces y mocks acordados entre las partes para no pisarse los pies.
+El monolito ya traía su propia API. Por esa misma época apareció React, y al revisar la API 2.0 el equipo decidió partirlo en dos: una API modular en Sinatra y el frontend en React. La idea: avanzar en paralelo, con interfaces y mocks acordados entre las partes para no pisarse los pies.
 
 Aquí fue donde empezó mi viaje hacia DDD. No porque alguien dijera "vamos a hacer DDD" — fue porque el negocio empezó a pedir flexibilidad que la estructura no daba. Aterrizamos en la gema [`interactor`](https://github.com/collectiveidea/interactor) de collectiveidea. Validamos inputs con DTOs. Y separamos más explícito qué cosa vivía dónde: HTTP por su lado, lógica de negocio por otro, y la infraestructura en su propio rincón.
 
