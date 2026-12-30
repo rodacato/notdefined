@@ -77,7 +77,7 @@ export const cv = {
   experience: [
     {
       company: 'Encontrack',
-      role: 'Senior Software Engineer (Consultant)',
+      role: 'Senior Software Engineer (Contract)',
       period: 'Jun 2025 – Present',
       location: 'Remote',
       highlights: [
@@ -91,14 +91,16 @@ export const cv = {
     },
     {
       company: 'Monato',
-      role: 'Senior Engineer (Consultant)',
+      role: 'Senior Engineer (Contract)',
       period: 'Mar 2025 – Mar 2026',
       location: 'Remote',
       highlights: [
-        'Led the audit, architectural redesign, and optimization of a cloud-based bill-payments platform (Ruby API).',
-        'Designed a DDD + hexagonal + event-driven architecture; migrated the API V1 → V2 behind a canary proxy for zero-downtime rollout.',
+        'Led the audit and redesign of a bill-payments API (Ruby) around DDD, hexagonal and event-driven patterns; the new domain layer went live behind the existing V1.',
+        'Helped the team build a payment-provider integration on the new design in one week, against up to two months reported before.',
+        'Built and deployed the V2 REST interface behind a routing proxy for a gradual migration; a change in company scope stopped it before client release.',
+        'Trained a team of 4–5 developers in the new architecture, so they could carry it on after my contract ended.',
         'Established a formal technical-proposal process — authored and documented 17 FIPs (Finco Improvement Proposals) — to guide engineering decisions across the team.',
-        'Built an experimental AI-assisted workflow (Claude Code skills and commands) that guided a FIP from proposal through implementation and review, before spec-driven tooling was common.',
+        'Built an experimental AI-assisted workflow (Claude Code skills and commands) that guided a FIP from proposal through implementation and review.',
         'Implemented a persisted Event Store for domain events, dependency injection with dry-system, and OAuth 2.0 for the V2 API.',
         'Set up an E2E regression suite and a DevContainer to streamline team onboarding.',
       ],
@@ -263,7 +265,7 @@ export const cv = {
     },
   ],
 
-  awards: ['Rails Rumble 2015 — Winner'],
+  awards: ['Rails Rumble 2015 — 6th overall, 2nd among solo developers'],
 
   interests: [
     'Woodworking & DIY',
