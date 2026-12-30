@@ -1,13 +1,11 @@
 # AGENTS.md — Contexto para agentes AI
 
-Este archivo es el índice de contexto para agentes AI (Claude Code, Copilot, etc.) trabajando en `notdefined.dev`.
-
----
+`notdefined.dev` es el blog técnico personal de Adrian Castillo: Astro + Tailwind, contenido en Markdown con Content Collections, deploy en GitHub Pages.
 
 ## Antes de cualquier tarea
 
 1. **Instrucciones locales** — si existe `CLAUDE.local.md` en la raíz, léelo: es el archivo de instrucciones personal de quien trabaja en esta máquina, en `.gitignore` y nunca se commitea. Claude Code lo carga solo. Suma las preferencias de esa persona sobre este archivo; si choca con una regla del proyecto, pregunta en vez de elegir.
-2. **Persona según la tarea** — abajo.
+2. **Lo que pide tu tarea** — la tabla de abajo.
 
 ---
 
@@ -21,22 +19,10 @@ Este archivo es el índice de contexto para agentes AI (Claude Code, Copilot, et
 | Revisar un blog post terminado con panel de audiencia simulada | [docs/editorial/audience-panel.md](docs/editorial/audience-panel.md) |
 | Consultar al panel de expertos (Core + Situational) | [docs/research/experts.md](docs/research/experts.md) |
 | Diseño visual / generar pantallas con AI design tools | [design/](design/README.md) (brand en [design/brand/](design/brand/README.md)) |
-| Ambas cosas (técnico + editorial) | Lee los dos |
-
----
-
-## Sobre el proyecto
-
-`notdefined.dev` es el blog técnico personal de Adrian Castillo.
-Stack: Astro + Tailwind, deploy en GitHub Pages, contenido en Markdown via Content Collections.
-
-El proyecto tiene dos "modos" principales de trabajo:
-
-**Técnico** — construir y mantener el sitio.
-Guiado por [IDENTITY.md](IDENTITY.md): estándares de código, arquitectura, Definition of Done, mapa del repo, comandos.
-
-**Editorial** — escribir y editar contenido.
-Guiado por [docs/editorial/ghostwriter.md](docs/editorial/ghostwriter.md): voz de Adrian, guía de blog posts y TILs, prohibiciones de estilo. Revisión post-escritura con [docs/editorial/audience-panel.md](docs/editorial/audience-panel.md).
+| Cambiar el CV o un dato de carrera | [src/data/cv.ts](src/data/cv.ts), la fuente única de `/cv`, el PDF y `/about`; después, [el espejo del perfil](#consistencia-con-el-repo-de-perfil-rodacatorodacato) |
+| Entender para quién es el sitio y qué no es | [docs/vision/](docs/vision/README.md) |
+| Cambiar una decisión de arquitectura | [docs/architecture/](docs/architecture/README.md): los ADRs no se editan, se reemplazan con otro |
+| Técnico y editorial a la vez | Los dos archivos |
 
 ---
 
@@ -46,6 +32,8 @@ Guiado por [docs/editorial/ghostwriter.md](docs/editorial/ghostwriter.md): voz d
 - **No abrir PRs ni hacer push sin pedido explícito.** Default: commits locales.
 - **Chat en español; commits / issues / docs en inglés; contenido editorial en es-MX casual.**
 - **Para diseño: escribe prompts** (ver [design/prompts.md](design/prompts.md)) — no intentes mockups directos. Adrian los corre en Claude Design / Stitch / v0.
+- **Antes de dar algo por terminado, corre `npm run ci`** (tipos, lint, formato, Markdown, build y links). Si algo no corrió, dilo.
+- **No inventes datos de Adrian.** Ni cifras, ni fechas, ni anécdotas: si falta, pregunta.
 - **Accesibilidad: no es un feature, es parte de hacer bien la página.** Reglas abajo.
 
 ---
@@ -107,43 +95,3 @@ El workflow editorial corre en un **board privado** ([unpivotal](https://github.
 **Acciones seguras (defaults):** crear, leer, editar y mover historias en el board, desde su web o con su servidor MCP.
 
 **Check de fuga:** `npm run check:project` lista issues del repo público. Debería estar vacío salvo issues externos legítimos filed por lectores.
-
----
-
-## Documentación completa
-
-### Personas y operación
-
-| Archivo | Propósito |
-|---------|-----------|
-| `AGENTS.md` | Este archivo — índice de contexto para agentes AI |
-| `IDENTITY.md` | Persona técnica: arquitectura, estándares, repo map, comandos |
-| `docs/editorial/ghostwriter.md` | Persona editorial — voz, estilo, guía de redacción |
-| `docs/editorial/audience-panel.md` | Panel de audiencia simulada — revisión post-escritura |
-| `docs/research/experts.md` | Panel de expertos canónico (6 Core + 10 Situational) |
-
-### Pipeline editorial
-
-| Recurso | Propósito |
-|---------|-----------|
-| Board privado en [unpivotal](https://github.com/rodacato/unpivotal), proyecto `notdefined` | Ideas de posts (historias) — contexto, ángulo, experto sugerido, preguntas pendientes. Solo Adrian tiene acceso. |
-
-### Vision y arquitectura
-
-| Carpeta / archivo | Propósito |
-|-------------------|-----------|
-| `docs/vision/` | North star, audiencia, non-goals, JTBDs |
-| `docs/architecture/adr/` | Decisiones arquitectónicas inmutables (ADRs) |
-| `design/` | Componentes y prompts para AI design; brand (guía, tokens, kit portable) en `design/brand/` |
-
-### Local por contribuidor
-
-| Archivo | Propósito |
-|---------|-----------|
-| `CLAUDE.local.md` | Instrucciones personales de cada contribuidor (gitignored, nunca se commitea). |
-
-### Público
-
-| Archivo | Propósito |
-|---------|-----------|
-| `README.md` | Overview público: tech stack, dev setup, deploy |
