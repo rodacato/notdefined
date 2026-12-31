@@ -309,6 +309,17 @@ const ogImageURL = new URL('/logo.png', Astro.site);
     height: 1.05rem;
   }
 
+  /* Hidden from sight only: it is the name of the link to the home page. */
+  @media (max-width: 450px) {
+    .brand-name {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+  }
   @media (max-width: 640px) {
     .header-search {
       display: none;
