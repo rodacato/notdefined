@@ -17,7 +17,7 @@ export const cv = {
     { label: 'notdefined.dev', href: 'https://notdefined.dev' },
   ],
   summary:
-    "Backend engineer and tech lead, 17+ years in. I've worked on payments, HIPAA healthcare, a crypto exchange, eCommerce and vehicle telematics. Mostly Ruby and Rails, with Node.js/TypeScript alongside and Rust in production today. The work I do best is redesigning a backend while it keeps running and teaching the team the new design. I lean on functional Domain-Driven Design for that, because it leaves little doubt about where each piece of code goes. I build with AI every day, and what it writes has to stay simple enough for a person to review. I'll take boring infrastructure that works over clever infrastructure that doesn't.",
+    "Backend engineer and tech lead, building software since 2007. The work I do best is redesigning a backend while it keeps running and teaching the team the new design. Mostly Ruby and Rails, with Node.js and TypeScript alongside. I've worked on payments, healthcare, a crypto exchange, eCommerce and vehicle telematics. I lean on functional Domain-Driven Design, because it leaves little doubt about where each piece of code goes. I'll take boring infrastructure that works over clever infrastructure that doesn't.",
 
   // Curated skills taxonomy — professional/proven first. LinkedIn's dated
   // endorsements (jQuery, CoffeeScript, ActionScript, etc.) are intentionally
@@ -81,10 +81,10 @@ export const cv = {
       period: 'Jun 2025 – Present',
       location: 'Remote',
       highlights: [
-        'Core software team of a vehicle-tracking platform with 200,000+ vehicles across México. I maintain device communications and message processing.',
-        'Support and extend iotHub, the Rust layer that processes device messages in real time. I joined after the initial build and have added features and new device models.',
-        'Led the team that built DeviceManager (Rails), where equipment inventory and device commands live.',
+        'Core team of a vehicle-tracking platform with nearly 500,000 vehicles across México. Led the team that built DeviceManager (Rails), where equipment inventory and device commands live.',
         'Lead engineer on Encontrol, mostly on the Node/Express backend behind its React Native app.',
+        'Support and extend iotHub, the Rust layer that processes device messages in real time. I joined after the initial build and have added features and new device models.',
+        'Maintain device communications and message processing.',
         'DeviceManager and Encontrol both started as prototypes. They reached production because people kept using them every day.',
       ],
       stack: ['Rust', 'Ruby on Rails', 'Node.js', 'Express', 'React Native'],
@@ -96,9 +96,9 @@ export const cv = {
       location: 'Remote',
       highlights: [
         'Led the audit and redesign of a Rails bill-payments API around functional DDD, hexagonal and event-driven patterns. V1 kept its interface and ran on the new domain underneath.',
-        'Worked with the team on a payment-provider integration after the redesign. It took one week; I was told earlier ones had taken up to two months.',
-        'Trained 4–5 developers who were new to DDD. By the sixth month they were writing their own use cases, so the work could go on after my contract ended.',
         'Built the canary proxy that sent V1 payments to the new domain, one biller at a time, by percentage or by client, with a kill switch.',
+        'Trained 4–5 developers who were new to DDD. By the sixth month they were writing their own use cases, so the work could go on after my contract ended.',
+        'Worked with the team on a payment-provider integration after the redesign. It took one week; I was told earlier ones had taken up to two months.',
         'Built and deployed a V2 REST API on the same domain. It never opened to clients because the company changed scope first.',
         'Started a written proposal process so the team could argue on paper before writing code. I wrote 13 of the first 15 proposals.',
         'Built an experimental Claude Code plugin that took a proposal through planning, implementation and review.',
@@ -120,9 +120,8 @@ export const cv = {
       period: 'Sep 2019 – Mar 2025',
       location: 'Irvine, CA (Remote)',
       highlights: [
-        'Core team of a multi-tenant HIPAA healthcare platform while its traffic grew 10x.',
+        'Proposed folding the microservices of a multi-tenant HIPAA healthcare platform back into a monolith. Deploys were complex, integrations kept shifting, and we had to understand the business before splitting it again.',
         'Migrated the infrastructure from Heroku to AWS, for performance and cost.',
-        'Proposed folding the microservices back into a monolith. Deploys were complex, features and integrations kept shifting, and we had to understand the business before splitting it again.',
         'Implemented HIPAA safeguards for sensitive medical data.',
         'Built and maintained the core Sinatra APIs and React frontends.',
       ],
@@ -155,19 +154,20 @@ export const cv = {
       period: '2017 – 2019 (two engagements)',
       location: 'San Francisco Bay Area',
       highlights: [
-        'Led a Rails version upgrade for security and maintainability; designed the hiring eval and hired 2 senior Rails engineers.',
+        'First engagement: assigned full-time by Pay By Group when Maker was short of developers. Second: part-time contract, covering backend support and maintenance after the tech lead left.',
+        'Planned a step-by-step, zero-downtime upgrade of a Rails app that was out of support, and helped take it to Rails 5. Designed the hiring eval and hired 2 senior Rails engineers.',
         'Built a Rails Engine generating email templates from marketing pages (MJML + Inkscape), tuned for Outlook.',
       ],
       stack: ['Ruby on Rails', 'React', 'Elasticsearch', 'MJML', 'AWS Lambda'],
     },
     {
       company: 'eFORMance',
-      role: 'Senior Software Engineer',
+      role: 'Senior Software Engineer (Contract)',
       period: 'Jul 2017 – Mar 2019',
       location: 'Edmonton, Canada (Remote)',
       highlights: [
         'Rewrote an underperforming Rails prototype into a production B2B SaaS; refocused scope to core needs.',
-        'Integrated Kendo UI; deployed on DigitalOcean for cost efficiency.',
+        'Stayed on part-time for support, security updates and small features where it was adopted.',
       ],
       stack: ['Ruby on Rails', 'Node.js', 'Kendo UI', 'DigitalOcean'],
     },
@@ -239,7 +239,7 @@ export const cv = {
       location: 'Colima, México',
       highlights: [
         'Transitioned from PHP/Flex to Ruby on Rails; Flex UI for AI-powered assistants and Google Ads monitoring.',
-        "Maintained a nonprofit organization's PHP website; built the Modcloth eCommerce platform.",
+        "Maintained a nonprofit organization's PHP website; worked on the ModCloth eCommerce platform.",
       ],
       stack: ['PHP', 'Flex', 'Ruby on Rails'],
     },
