@@ -250,8 +250,7 @@ export const cv = {
       period: 'Dec 2007 – Dec 2008',
       location: 'Colima, México',
       highlights: [
-        'First professional role: a digital medical-records system replacing manual workflows.',
-        'Built a parallel prototype for a smooth legacy transition (PHP, Flex 3).',
+        'First professional role: worked on the laboratory module, for blood and other lab tests, of SAECCOL, the electronic medical records system that replaced handwritten paper records in Colima (PHP, Flex 3).',
       ],
       stack: ['PHP', 'Flex 3'],
     },
