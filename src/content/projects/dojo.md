@@ -27,7 +27,7 @@ repo: https://github.com/rodacato/dojo
 site: https://rodacato.github.io/dojo/
 accent: '#6366f1'
 icon: /projects/icons/dojo.svg
-order: 2
+order: 3
 posts:
   - /til/cerebro-de-vibe-coder/
 ---
