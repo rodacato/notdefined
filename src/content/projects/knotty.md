@@ -1,6 +1,6 @@
 ---
 name: Knotty
-tagline: Ese rincón ya tiene su próximo mueble.
+tagline: Muebles de triplay a tu medida, con su lista de cortes.
 product: >-
   Diseño de muebles de triplay para hacerlos tú. Eliges una base del catálogo,
   la ajustas a tu espacio en 3D y sales con la lista de cortes y los materiales
