@@ -24,7 +24,7 @@
     "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "^3.7.8",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.5.2",
+    "astro": "^7.5.3",
     "tailwindcss": "^4.3.3"
   },
   "devDependencies": {
@@ -32,14 +32,14 @@
     "@eslint/js": "^10.0.1",
     "eslint": "^10.17.0",
     "eslint-plugin-astro": "^3.2.3",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "linkinator": "^8.1.0",
-    "markdownlint-cli2": "^0.24.2",
+    "markdownlint-cli2": "^0.25.0",
     "prettier": "^3.10.3",
     "prettier-plugin-astro": "^1.1.2",
     "start-server-and-test": "^3.0.13",
     "typescript": "^5.8.2",
-    "typescript-eslint": "^8.76.0"
+    "typescript-eslint": "^8.77.0"
   },
   "overrides": {
     "re2js": "~2.8.7"
