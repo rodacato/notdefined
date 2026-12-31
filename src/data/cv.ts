@@ -84,7 +84,7 @@ export const cv = {
         'Core software team of a vehicle-tracking platform with 200,000+ vehicles across México. I maintain device communications and message processing.',
         'Support and extend iotHub, the Rust layer that processes device messages in real time. I joined after the initial build and have added features and new device models.',
         'Led the team that built DeviceManager (Rails), where equipment inventory and device commands live.',
-        'Lead engineer on Encontrol, mostly on the Node/Express backend behind its React Native apps.',
+        'Lead engineer on Encontrol, mostly on the Node/Express backend behind its React Native app.',
         'DeviceManager and Encontrol both started as prototypes. They reached production because people kept using them every day.',
       ],
       stack: ['Rust', 'Ruby on Rails', 'Node.js', 'Express', 'React Native'],
