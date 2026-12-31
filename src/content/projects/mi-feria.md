@@ -9,22 +9,22 @@ product: >-
   forzada, offline primero.
 technical: >-
   App móvil en React Native + Expo (Android primero) con TypeScript strict y
-  Expo Router file-based. Firestore con persistencia offline, Firebase Auth con
-  biométrico nativo, push vía FCM, observabilidad con Sentry y releases por EAS
-  Build con OTA updates.
+  Expo Router. Tus movimientos se guardan en SQLite, en el teléfono; Firebase
+  queda para el inicio de sesión. Desbloqueo con biométrico, observabilidad con
+  Sentry y actualizaciones OTA con Expo.
 stack:
   - React Native
   - Expo
   - TypeScript
-  - Firebase
-  - Firestore
+  - SQLite
+  - Firebase Auth
   - Sentry
 repo: https://mi-feria.notdefined.dev/
 site: https://mi-feria.notdefined.dev/
 accent: '#f59e0b'
 icon: /projects/icons/mi-feria.svg
 image: /projects/shots/mi-feria.webp
-order: 4
+order: 6
 posts:
   - /blog/construi-mi-feria-con-expo-y-el-plan-gratis-me-alcanzo/
   - /blog/pwa-como-alternativa-economica-a-una-app-nativa/
