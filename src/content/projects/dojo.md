@@ -1,6 +1,6 @@
 ---
 name: Dojo
-tagline: El dojo para devs que todavía tienen algo que probarse. A sí mismos.
+tagline: Un kata al día, unos cinco minutos y sin IA. Al final, un sensei (un LLM) te dice la verdad.
 product: >-
   Práctica self-hosted contra el vibe coding: un kata sorpresa al día, unos
   cinco minutos, sin IA y con el timer corriendo. Un sensei (un LLM con un rol y
@@ -27,6 +27,8 @@ repo: https://github.com/rodacato/dojo
 site: https://rodacato.github.io/dojo/
 accent: '#6366f1'
 icon: /projects/icons/dojo.svg
+featured: true
+image: /projects/shots/dojo.webp
 order: 3
 posts:
   - /til/cerebro-de-vibe-coder/

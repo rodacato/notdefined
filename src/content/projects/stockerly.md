@@ -1,6 +1,6 @@
 ---
 name: Stockerly
-tagline: Piensa antes de comprar o vender.
+tagline: Te ayuda a pensar antes de comprar o vender tus inversiones.
 product: >-
   Te ayuda a entender cómo inviertes y a pensar tu siguiente movimiento.
   Escribes por qué tienes algo y a qué precio saldrías; te avisa cuando llega y

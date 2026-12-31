@@ -1,6 +1,6 @@
 ---
 name: Drawhaus
-tagline: Tu pizarrón, en tu servidor.
+tagline: 'Un pizarrón para ti y tus agentes de código: ellos dibujan, tú editas y comentas.'
 product: >-
   Un pizarrón para ti y tus agentes de código, montado sobre Excalidraw. El
   agente dibuja por MCP, tú editas y comentas en el tablero, y él te contesta
@@ -28,5 +28,7 @@ site: https://rodacato.github.io/drawhaus/
 accent: '#3b82f6'
 icon: /projects/icons/drawhaus.svg
 image: /projects/shots/drawhaus.webp
+featured: true
+accessByRequest: true
 order: 1
 ---

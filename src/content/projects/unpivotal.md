@@ -1,6 +1,6 @@
 ---
 name: Unpivotal
-tagline: Un solo backlog, en orden, para mí y mis agentes.
+tagline: Un tracker privado para una persona. Los agentes trabajan las historias; aceptar me toca a mí.
 product: >-
   Crecí con Pivotal Tracker y nunca encontré con qué cambiarlo: Jira es
   demasiado para una sola persona, y GitHub Projects me resultó más burocracia
@@ -24,5 +24,7 @@ stack:
 repo: https://github.com/rodacato/unpivotal
 icon: /projects/icons/unpivotal.svg
 image: /projects/shots/unpivotal.webp
+featured: true
+selfHost: https://github.com/rodacato/unpivotal#run-it
 order: 2
 ---

@@ -42,7 +42,6 @@ const projectsCollection = defineCollection({
   schema: z.object({
     name: z.string(),
     tagline: z.string(),
-    why: z.string().optional(),
     product: z.string(),
     technical: z.string(),
     stack: z.array(z.string()).default([]),
@@ -51,6 +50,9 @@ const projectsCollection = defineCollection({
     accent: z.string().optional(),
     icon: z.string().optional(),
     image: z.string().optional(),
+    featured: z.boolean().default(false),
+    accessByRequest: z.boolean().default(false),
+    selfHost: z.url().optional(),
     order: z.number().default(0),
     posts: z.array(z.string().regex(/^\/(blog|til)\/[^/]+\/$/)).default([]),
   }),
