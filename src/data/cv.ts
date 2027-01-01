@@ -121,7 +121,7 @@ export const cv = {
       location: 'Irvine, CA (Remote)',
       highlights: [
         'Proposed folding the microservices of a multi-tenant HIPAA healthcare platform back into a monolith. Deploys were complex, integrations kept shifting, and we had to understand the business before splitting it again.',
-        'Our team replaced a 30-day charge with monthly subscriptions. We could replace the whole flow because it lived in a single use case.',
+        'Our team replaced a 30-day charge with monthly subscriptions, by swapping a single use case.',
         'Worked with an outside DevOps engineer on the move from Heroku to AWS, then maintained and extended the infrastructure with Terraform and Docker.',
         'Built and maintained the core Sinatra APIs and React frontends.',
       ],
