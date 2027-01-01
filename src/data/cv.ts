@@ -121,8 +121,8 @@ export const cv = {
       location: 'Irvine, CA (Remote)',
       highlights: [
         'Proposed folding the microservices of a multi-tenant HIPAA healthcare platform back into a monolith. Deploys were complex, integrations kept shifting, and we had to understand the business before splitting it again.',
-        'Migrated the infrastructure from Heroku to AWS, for performance and cost.',
-        'Implemented HIPAA safeguards for sensitive medical data.',
+        'Our team replaced a 30-day charge with monthly subscriptions. We could replace the whole flow because it lived in a single use case.',
+        'Worked with an outside DevOps engineer on the move from Heroku to AWS, then maintained and extended the infrastructure with Terraform and Docker.',
         'Built and maintained the core Sinatra APIs and React frontends.',
       ],
       stack: [
@@ -138,7 +138,7 @@ export const cv = {
     },
     {
       company: 'michelada.io',
-      role: 'Senior Software Engineer · Team Lead',
+      role: 'Senior Software Engineer',
       period: 'Feb 2018 – Sep 2019',
       location: 'Colima, México',
       highlights: [
@@ -155,7 +155,7 @@ export const cv = {
       location: 'San Francisco Bay Area',
       highlights: [
         'First engagement: assigned full-time by Pay By Group when Maker was short of developers. Second: part-time contract, covering backend support and maintenance after the tech lead left.',
-        'Planned a step-by-step, zero-downtime upgrade of a Rails app that was out of support, and helped take it to Rails 5. Designed the hiring eval and hired 2 senior Rails engineers.',
+        'Planned a step-by-step, zero-downtime upgrade of a Rails app that was out of support, and helped take it to Rails 5. Designed the hiring evaluation and gave the technical approval for two senior Rails hires.',
         'Built a Rails Engine generating email templates from marketing pages (MJML + Inkscape), tuned for Outlook.',
       ],
       stack: ['Ruby on Rails', 'React', 'Elasticsearch', 'MJML', 'AWS Lambda'],
@@ -209,12 +209,12 @@ export const cv = {
     {
       company: 'Crowd Interactive',
       earlier: true,
-      role: 'Senior Software Engineer · Team Lead',
+      role: 'Senior Software Engineer',
       period: 'Mar 2013 – Oct 2015',
       location: 'Colima, México',
       highlights: [
         'Led the team for Igobono, a high-demand social marketplace.',
-        "Built a Sinatra & Angular API for Red Bull's photo-sharing media system.",
+        "Built a Sinatra API for Red Bull's photo-sharing media system, with Angular on the front end.",
         'Balanced Heroku & Engine Yard; direct client engagement on product and feasibility.',
       ],
       stack: ['Ruby on Rails', 'Sinatra', 'AngularJS', 'Heroku', 'Engine Yard'],
