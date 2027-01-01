@@ -5,7 +5,7 @@
 export const cv = {
   name: 'Adrian Castillo',
   title: 'Senior Backend Engineer · Tech Lead',
-  lane: 'Functional DDD · LLM integrations',
+  lane: 'Ruby on Rails · Node.js · TypeScript',
   location: 'Colima, México',
   email: 'rodacato@gmail.com',
   links: [
@@ -81,11 +81,10 @@ export const cv = {
       period: 'Jun 2025 – Present',
       location: 'Remote',
       highlights: [
-        'Core team of a vehicle-tracking platform with nearly 500,000 vehicles across México. Led the team that built DeviceManager (Rails), where equipment inventory and device commands live.',
+        'Core team of a nationwide vehicle-tracking platform in México. Designed DeviceManager (Rails), the tool for equipment inventory and device commands, and led the team that built it.',
         'Lead engineer on Encontrol, mostly on the Node/Express backend behind its React Native app.',
         'Support and extend iotHub, the Rust layer that processes device messages in real time. I joined after the initial build and have added features and new device models.',
         'Maintain device communications and message processing.',
-        'DeviceManager and Encontrol both started as prototypes. They reached production because people kept using them every day.',
       ],
       stack: ['Rust', 'Ruby on Rails', 'Node.js', 'Express', 'React Native'],
     },
@@ -120,7 +119,7 @@ export const cv = {
       period: 'Sep 2019 – Mar 2025',
       location: 'Irvine, CA (Remote)',
       highlights: [
-        'Proposed folding the microservices of a multi-tenant HIPAA healthcare platform back into a monolith. Deploys were complex, integrations kept shifting, and we had to understand the business before splitting it again.',
+        'Proposed folding five tangled microservices of a HIPAA healthcare platform into the most-used one. Moving two made development easier, improved performance and let us retire servers with the same traffic.',
         'Our team replaced a 30-day charge with monthly subscriptions, by swapping a single use case.',
         'Worked with an outside DevOps engineer on the move from Heroku to AWS, then maintained and extended the infrastructure with Terraform and Docker.',
         'Built and maintained the core Sinatra APIs and React frontends.',
@@ -177,9 +176,9 @@ export const cv = {
       period: 'Apr 2016 – May 2018',
       location: 'San Francisco Bay Area',
       highlights: [
-        'Led the move to an API-first model for group payments: the Rails app became a modular Sinatra API with a React frontend, as part of API 2.0.',
+        'Helped decide, design and build API 2.0 for group payments with the team: the Rails app became a modular Sinatra API with a React frontend.',
         'Migrated payments to Stripe Connected Accounts — compliance and efficiency.',
-        'Introduced Domain-Driven Design for the payment domain; XP practices.',
+        'Brought Clean Architecture, with some DDD ideas, to the payment domain; XP practices.',
       ],
       stack: ['Ruby on Rails', 'Sinatra', 'React', 'Stripe', 'DDD'],
     },
