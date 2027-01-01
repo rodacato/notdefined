@@ -11,6 +11,8 @@ interface Props {
   hideSearch?: boolean;
   bare?: boolean;
   noindex?: boolean;
+  /** Path in `public/` to a 1200 × 630 share image. Without it, the logo is used. */
+  shareImage?: string;
 }
 
 const {
@@ -20,10 +22,11 @@ const {
   hideSearch = false,
   bare = false,
   noindex = false,
+  shareImage,
 } = Astro.props;
 const maxWidth = width === 'wide' ? 'max-w-5xl' : 'max-w-3xl';
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
-const ogImageURL = new URL('/logo.png', Astro.site);
+const ogImageURL = new URL(shareImage ?? '/logo.png', Astro.site);
 ---
 
 <!doctype html>
@@ -54,7 +57,10 @@ const ogImageURL = new URL('/logo.png', Astro.site);
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalURL} />
     <meta property="og:image" content={ogImageURL} />
-    <meta name="twitter:card" content="summary" />
+    <meta
+      name="twitter:card"
+      content={shareImage ? 'summary_large_image' : 'summary'}
+    />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImageURL} />
